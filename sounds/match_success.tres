@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="MPFSoundAsset" load_steps=4 format=3 uid="uid://vksaowb311mv"]
+
+[ext_resource type="Script" uid="uid://bsvo8cxf10088" path="res://addons/mpf-gmc/classes/mpf_sound_marker.gd" id="1_slg1t"]
+[ext_resource type="Script" uid="uid://e2h352i1jeqi" path="res://addons/mpf-gmc/classes/mpf_sound.gd" id="2_h0bt3"]
+[ext_resource type="AudioStream" uid="uid://bifxkljt8i1rq" path="res://sounds/matchsuccessnew_blockfighter298.ogg" id="3_slg1t"]
+
+[resource]
+script = ExtResource("2_h0bt3")
+stream = ExtResource("3_slg1t")
+bus = "effects"
+metadata/_custom_type_script = "uid://e2h352i1jeqi"

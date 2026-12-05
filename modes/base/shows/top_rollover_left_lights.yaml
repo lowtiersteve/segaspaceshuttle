@@ -1,0 +1,7 @@
+#show_version=6
+
+- duration: -1
+  lights:
+    l_left_pop: FFFFFF
+    l_left_spinner_insert: FFFFFF
+    l_whenlit_topleft: FFFFFF

@@ -1,0 +1,181 @@
+2026-06-03 18:54:34,449 : INFO : root : Loading config.
+2026-06-03 18:54:34,453 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2026-06-03 18:54:34,453 : WARNING : ConfigProcessor : Config file in cache changed: C:\venv2\mpf\segaspaceshuttle\config\config.yaml
+2026-06-03 18:54:34,454 : INFO : ConfigProcessor : Loading config from file c:\venv2\mpf\Lib\site-packages\mpf\mpfconfig.yaml.
+2026-06-03 18:54:34,465 : INFO : ConfigProcessor : Loading config: c:\venv2\mpf\Lib\site-packages\mpf\mpfconfig.yaml
+2026-06-03 18:54:34,466 : INFO : ConfigProcessor : Loading config from file C:\venv2\mpf\segaspaceshuttle\config\config.yaml.
+2026-06-03 18:54:34,473 : INFO : ConfigProcessor : Loading config: C:\venv2\mpf\segaspaceshuttle\config\config.yaml
+2026-06-03 18:54:34,477 : INFO : ConfigProcessor : Loading config: C:\venv2\mpf\segaspaceshuttle\config\coils.yaml
+2026-06-03 18:54:34,482 : INFO : ConfigProcessor : Loading config: C:\venv2\mpf\segaspaceshuttle\config\switches.yaml
+2026-06-03 18:54:34,499 : INFO : ConfigProcessor : Loading config: C:\venv2\mpf\segaspaceshuttle\config\lights.yaml
+2026-06-03 18:54:34,510 : INFO : ConfigProcessor : Config file cache created: C:\Users\sdona\AppData\Local\Temp\f83a81937565ceef0ea4485306136ba1.mpf_cache
+2026-06-03 18:54:34,714 : WARNING : ConfigProcessor : Config file in cache changed: C:\venv2\mpf\segaspaceshuttle\modes\attract\config\attract.yaml
+2026-06-03 18:54:34,714 : INFO : ConfigProcessor : Loading config from file c:\venv2\mpf\Lib\site-packages\mpf\modes\attract\config\attract.yaml.
+2026-06-03 18:54:34,726 : INFO : ConfigProcessor : Loading config: c:\venv2\mpf\Lib\site-packages\mpf\modes\attract\config\attract.yaml
+2026-06-03 18:54:34,727 : INFO : ConfigProcessor : Loading config from file C:\venv2\mpf\segaspaceshuttle\modes\attract\config\attract.yaml.
+2026-06-03 18:54:34,729 : INFO : ConfigProcessor : Loading config: C:\venv2\mpf\segaspaceshuttle\modes\attract\config\attract.yaml
+2026-06-03 18:54:34,730 : INFO : ConfigProcessor : Config file cache created: C:\Users\sdona\AppData\Local\Temp\f106d4c732d76c334630537b367b098f.mpf_cache
+2026-06-03 18:54:34,731 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\101ab02411d379c3859e5d9ddf38a8e4.mpf_cache
+2026-06-03 18:54:34,733 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\f106d4c732d76c334630537b367b098f.mpf_cache
+2026-06-03 18:54:34,760 : WARNING : ConfigProcessor : Config file in cache changed: C:\venv2\mpf\segaspaceshuttle\modes\base\config\base.yaml
+2026-06-03 18:54:34,760 : INFO : ConfigProcessor : Loading config from file C:\venv2\mpf\segaspaceshuttle\modes\base\config\base.yaml.
+2026-06-03 18:54:34,780 : INFO : ConfigProcessor : Loading config: C:\venv2\mpf\segaspaceshuttle\modes\base\config\base.yaml
+2026-06-03 18:54:34,782 : INFO : ConfigProcessor : Config file cache created: C:\Users\sdona\AppData\Local\Temp\077f4d1815c1b4420bf536c61663fca1.mpf_cache
+2026-06-03 18:54:34,783 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\01aff774a9d46b2cf7ea9786308b87ef.mpf_cache
+2026-06-03 18:54:34,784 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\bd202a69d6066d56ab5369b4e15ddb84.mpf_cache
+2026-06-03 18:54:34,784 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\76eaeffd14903c4d83c26193334094b7.mpf_cache
+2026-06-03 18:54:34,786 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\2c22f294c6985afa41d849546b232723.mpf_cache
+2026-06-03 18:54:34,787 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\cb6ecfeeb91b15cf0bc44f28c6d00ca8.mpf_cache
+2026-06-03 18:54:34,788 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\379d470c6758a560a7650fc5dfdfd600.mpf_cache
+2026-06-03 18:54:34,788 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\04c0aff0b1448ada09bfd1bbd4597d52.mpf_cache
+2026-06-03 18:54:34,789 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\a6c9d8c54298bae77c0a8d4e09991457.mpf_cache
+2026-06-03 18:54:34,790 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\648e0a363efe048e53db93150801ffa9.mpf_cache
+2026-06-03 18:54:34,790 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\c7e47f0815a66a4c69f02290ca71f4af.mpf_cache
+2026-06-03 18:54:34,791 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\0baa7ad5e6776edf75cbb06e1d1f98c4.mpf_cache
+2026-06-03 18:54:34,792 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\f6deaef1e1ce3086ed79f64fd2790a94.mpf_cache
+2026-06-03 18:54:34,793 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\b76747cfcfa4e1804aa3522e0107bd38.mpf_cache
+2026-06-03 18:54:34,794 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\0b258d35fc23bb7b7c9c66a54c275192.mpf_cache
+2026-06-03 18:54:34,794 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\13a632dc70035ed097eb39da48399f35.mpf_cache
+2026-06-03 18:54:34,794 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\cdb7652bedca10955aa298313c159de1.mpf_cache
+2026-06-03 18:54:34,796 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\e6c9a6fb9100575812b5b37f4d4508cc.mpf_cache
+2026-06-03 18:54:34,796 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\ffc4ab256374e5389745ef71f543144c.mpf_cache
+2026-06-03 18:54:34,797 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\15308581d07559e029ce614e143f328c.mpf_cache
+2026-06-03 18:54:34,797 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\d4b6a98bf18296d27d391ed5bccee0d2.mpf_cache
+2026-06-03 18:54:34,797 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\7675e3fc872bb0bd33b1aa9ae71782b5.mpf_cache
+2026-06-03 18:54:34,798 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\23409d985bafb0e8ec9f7d303edad1b3.mpf_cache
+2026-06-03 18:54:34,799 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\e0ead9b48c6868a61a3664d5782e2bd4.mpf_cache
+2026-06-03 18:54:34,799 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\f33401336bcbe3f27442a4e2b59010ae.mpf_cache
+2026-06-03 18:54:34,801 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\f055248431c26a87f5bc2314dc302007.mpf_cache
+2026-06-03 18:54:34,801 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\17f5b81477eae84bd4040ca08ef94038.mpf_cache
+2026-06-03 18:54:34,801 : WARNING : ConfigProcessor : Config file in cache changed: C:\venv2\mpf\segaspaceshuttle\modes\base\shows\.\danger_light_show.yaml
+2026-06-03 18:54:34,801 : INFO : ConfigProcessor : Loading config from file C:\venv2\mpf\segaspaceshuttle\modes\base\shows\.\danger_light_show.yaml.
+2026-06-03 18:54:34,805 : INFO : ConfigProcessor : Loading config: C:\venv2\mpf\segaspaceshuttle\modes\base\shows\.\danger_light_show.yaml
+2026-06-03 18:54:34,806 : INFO : ConfigProcessor : Config file cache created: C:\Users\sdona\AppData\Local\Temp\717f8a4e1416de69b0a7fff7c03166e2.mpf_cache
+2026-06-03 18:54:34,807 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\29f9e1a6b1e6fabf0aae6353fbb6be03.mpf_cache
+2026-06-03 18:54:34,807 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\ac7574ceff82549f63cbf80bcfcde073.mpf_cache
+2026-06-03 18:54:34,808 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\e9b932756fdc710f41f8fee2c9eb69ad.mpf_cache
+2026-06-03 18:54:34,809 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\12404adb0dc05602aa89a4ead6b7ad22.mpf_cache
+2026-06-03 18:54:34,810 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\51ef06377dfe228648ae7103bf7303bc.mpf_cache
+2026-06-03 18:54:34,810 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\8625a065e0827a29309af362aced16c1.mpf_cache
+2026-06-03 18:54:34,811 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\5ee6080c7d3f20b886570228463576c0.mpf_cache
+2026-06-03 18:54:34,811 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\e4bc9af6c3e12f57f002d10ad2b4c54e.mpf_cache
+2026-06-03 18:54:34,812 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\66de90a3d90e14b9b07f772046839249.mpf_cache
+2026-06-03 18:54:34,812 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\e4faa12da855d5f5c7426df26d300a25.mpf_cache
+2026-06-03 18:54:34,813 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\c40608534d38bfa05f4f444f97017a96.mpf_cache
+2026-06-03 18:54:34,813 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\a31ae3b13e615fda3c84421d431b333c.mpf_cache
+2026-06-03 18:54:34,814 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\c0d3f4c650b698b27cc960985c7381ce.mpf_cache
+2026-06-03 18:54:34,815 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\2a96cfe433b15fee41bfe8cc6c767fd0.mpf_cache
+2026-06-03 18:54:34,816 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\eefc7f2a76309836e5e93edbe535a49b.mpf_cache
+2026-06-03 18:54:34,816 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\2fc50a4116d8064fe5d0da103408fc63.mpf_cache
+2026-06-03 18:54:34,817 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\89ddbe1a1413f2b7e980191590b29a49.mpf_cache
+2026-06-03 18:54:34,818 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\afa677cf1e0946f255569e5937080be8.mpf_cache
+2026-06-03 18:54:34,818 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\33be30c745a6fece0481ebc36beaa565.mpf_cache
+2026-06-03 18:54:34,818 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\336f9918fe6ed0ab31aa9a523b57d6d6.mpf_cache
+2026-06-03 18:54:34,819 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\d8669f6547967a0110f4ac097682b5e4.mpf_cache
+2026-06-03 18:54:34,820 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\cc3be880427b72c8d7ac8d94bc16f6f3.mpf_cache
+2026-06-03 18:54:34,820 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\2aae8065c14ba52619f4d6dd23ed70e8.mpf_cache
+2026-06-03 18:54:34,821 : INFO : Machine : Mission Pinball Framework Core Engine v0.81.0.dev2
+2026-06-03 18:54:34,821 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': True, 'configfile': ['config.yaml'], 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2026-06-03-18-54-34-mpf-PinballLaptop.log', 'pause': False, 'production': False, 'text_ui': True, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': 'smart_virtual', 'syslog_address': None, 'full_logfile_path': 'C:\\venv2\\mpf\\segaspaceshuttle\\logs\\2026-06-03-18-54-34-mpf-PinballLaptop.log'}
+2026-06-03 18:54:34,821 : INFO : Machine : MPF path: c:\venv2\mpf\Lib\site-packages\mpf
+2026-06-03 18:54:34,821 : INFO : Machine : Machine path: C:\venv2\mpf\segaspaceshuttle
+2026-06-03 18:54:34,821 : INFO : Machine : Platform: win32
+2026-06-03 18:54:34,821 : INFO : Machine : Python executable location: c:\venv2\mpf\Scripts\python.exe
+2026-06-03 18:54:34,821 : INFO : Machine : Python version: 3.11.9 (64-bit)
+2026-06-03 18:54:34,823 : INFO : Machine : Initializing MPF...
+2026-06-03 18:54:35,026 : INFO : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2026-06-03 18:54:35,090 : INFO : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.6, 'prev_value': None, 'change': True}
+2026-06-03 18:54:35,090 : INFO : EventManager : Event: ======'machine_var_game_just_played'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-03 18:54:35,090 : INFO : EventManager : Event: ======'machine_var_playfield_match_number'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-03 18:54:35,090 : INFO : EventManager : Event: ======'machine_var_match_player1_number'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-03 18:54:35,090 : INFO : EventManager : Event: ======'machine_var_match_player2_number'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-03 18:54:35,090 : INFO : EventManager : Event: ======'machine_var_player2_in_game'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-03 18:54:35,090 : INFO : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.81.0.dev2', 'prev_value': None, 'change': True}
+2026-06-03 18:54:35,090 : INFO : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.81.0.dev2, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2026-06-03 18:54:35,090 : INFO : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.11.9', 'prev_value': None, 'change': True}
+2026-06-03 18:54:35,102 : INFO : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-10-10.0.26200-SP0', 'prev_value': None, 'change': True}
+2026-06-03 18:54:35,103 : INFO : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2026-06-03 18:54:35,103 : INFO : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '10', 'prev_value': None, 'change': True}
+2026-06-03 18:54:35,103 : INFO : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26200', 'prev_value': None, 'change': True}
+2026-06-03 18:54:35,103 : INFO : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2026-06-03 18:54:35,103 : INFO : EventManager : Event: ======'machine_var_log_file_path'====== Args={'value': 'C:\\venv2\\mpf\\segaspaceshuttle\\logs\\2026-06-03-18-54-34-mpf-PinballLaptop.log', 'prev_value': None, 'change': True}
+2026-06-03 18:54:35,103 : INFO : EventManager : Event: ======'init_phase_1'====== Args={}
+2026-06-03 18:54:35,150 : ERROR : ConfigValidator : Your config contains a value for the setting "ball_number_on_displays:control_events:int", but this is not a valid setting name.
+2026-06-03 18:54:35,150 : ERROR : asyncio : Exception in callback EventManager._async_handler_done(<QueuedEvent>)(<Task finishe...tting name.')>) at c:\venv2\mpf\Lib\site-packages\mpf\core\events.py:124
+handle: <Handle EventManager._async_handler_done(<QueuedEvent>)(<Task finishe...tting name.')>) at c:\venv2\mpf\Lib\site-packages\mpf\core\events.py:124>
+Traceback (most recent call last):
+  File "C:\Program Files\Python311\Lib\asyncio\events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+  File "c:\venv2\mpf\Lib\site-packages\mpf\core\events.py", line 127, in _async_handler_done
+    future.result()
+  File "c:\venv2\mpf\Lib\site-packages\mpf\core\device_manager.py", line 89, in _load_device_modules
+    await self.machine.mode_controller.load_mode_devices()
+  File "c:\venv2\mpf\Lib\site-packages\mpf\core\mode_controller.py", line 86, in load_mode_devices
+    await mode.load_mode_devices()
+  File "c:\venv2\mpf\Lib\site-packages\mpf\core\mode.py", line 438, in load_mode_devices
+    settings = device.validate_and_parse_config(settings, True, "mode:" + self.name)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\venv2\mpf\Lib\site-packages\mpf\core\device.py", line 108, in validate_and_parse_config
+    self.machine.config_validator.validate_config(
+  File "c:\venv2\mpf\Lib\site-packages\mpf\core\config_validator.py", line 164, in validate_config
+    return self._validate_config(config_spec, source, base_spec=base_spec, add_missing_keys=add_missing_keys,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\venv2\mpf\Lib\site-packages\mpf\core\config_validator.py", line 204, in _validate_config
+    processed_config[k] = self.validate_config_item(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\venv2\mpf\Lib\site-packages\mpf\core\config_validator.py", line 256, in validate_config_item
+    new_list.append(self.validate_item(i, validation, validation_failure_info))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\venv2\mpf\Lib\site-packages\mpf\core\config_validator.py", line 699, in validate_item
+    return self.validator_list[validator](item, validation_failure_info=validation_failure_info, param=param)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\venv2\mpf\Lib\site-packages\mpf\core\config_validator.py", line 368, in _validate_type_subconfig
+    return self._validate_config(attribute, item, validation_failure_info=validation_failure_info,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\venv2\mpf\Lib\site-packages\mpf\core\config_validator.py", line 177, in _validate_config
+    self.check_for_invalid_sections(this_spec, source, validation_failure_info)
+  File "c:\venv2\mpf\Lib\site-packages\mpf\core\config_validator.py", line 345, in check_for_invalid_sections
+    raise ConfigFileError('Your config contains a value for the '
+mpf.exceptions.config_file_error.ConfigFileError: Config File Error in ConfigValidator: Your config contains a value for the setting "ball_number_on_displays:control_events:int", but this is not a valid setting name. Error Code: CFE-ConfigValidator-2 (https://missionpinball.org/latest/logs)
+2026-06-03 18:54:35,272 : INFO : Machine : Starting the main run loop with active modes: []
+2026-06-03 18:54:35,272 : WARNING : Machine : Attract mode is not active, game will not be playable. Please check your attract mode configuration.
+2026-06-03 18:54:35,274 : INFO : Machine : Shutting down...
+2026-06-03 18:54:35,274 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2026-06-03 18:54:36,294 : ERROR : Machine : Runtime Exception
+Traceback (most recent call last):
+  File "c:\venv2\mpf\Lib\site-packages\mpf\core\machine.py", line 810, in _run_loop
+    raise self._exception['exception']
+  File "C:\Program Files\Python311\Lib\asyncio\events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+  File "c:\venv2\mpf\Lib\site-packages\mpf\core\events.py", line 127, in _async_handler_done
+    future.result()
+  File "c:\venv2\mpf\Lib\site-packages\mpf\core\device_manager.py", line 89, in _load_device_modules
+    await self.machine.mode_controller.load_mode_devices()
+  File "c:\venv2\mpf\Lib\site-packages\mpf\core\mode_controller.py", line 86, in load_mode_devices
+    await mode.load_mode_devices()
+  File "c:\venv2\mpf\Lib\site-packages\mpf\core\mode.py", line 438, in load_mode_devices
+    settings = device.validate_and_parse_config(settings, True, "mode:" + self.name)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\venv2\mpf\Lib\site-packages\mpf\core\device.py", line 108, in validate_and_parse_config
+    self.machine.config_validator.validate_config(
+  File "c:\venv2\mpf\Lib\site-packages\mpf\core\config_validator.py", line 164, in validate_config
+    return self._validate_config(config_spec, source, base_spec=base_spec, add_missing_keys=add_missing_keys,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\venv2\mpf\Lib\site-packages\mpf\core\config_validator.py", line 204, in _validate_config
+    processed_config[k] = self.validate_config_item(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\venv2\mpf\Lib\site-packages\mpf\core\config_validator.py", line 256, in validate_config_item
+    new_list.append(self.validate_item(i, validation, validation_failure_info))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\venv2\mpf\Lib\site-packages\mpf\core\config_validator.py", line 699, in validate_item
+    return self.validator_list[validator](item, validation_failure_info=validation_failure_info, param=param)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\venv2\mpf\Lib\site-packages\mpf\core\config_validator.py", line 368, in _validate_type_subconfig
+    return self._validate_config(attribute, item, validation_failure_info=validation_failure_info,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\venv2\mpf\Lib\site-packages\mpf\core\config_validator.py", line 177, in _validate_config
+    self.check_for_invalid_sections(this_spec, source, validation_failure_info)
+  File "c:\venv2\mpf\Lib\site-packages\mpf\core\config_validator.py", line 345, in check_for_invalid_sections
+    raise ConfigFileError('Your config contains a value for the '
+mpf.exceptions.config_file_error.ConfigFileError: Config File Error in ConfigValidator: Your config contains a value for the setting "ball_number_on_displays:control_events:int", but this is not a valid setting name. Error Code: CFE-ConfigValidator-2 (https://missionpinball.org/latest/logs)
+2026-06-03 18:54:36,520 : INFO : crash_reporter : Will not report crash as "report_crashes" mode is "never"
+2026-06-03 18:54:36,521 : INFO : root : MPF run loop ended.

@@ -1,0 +1,1241 @@
+#config_version=6
+
+mode:
+  start_events: ball_starting
+  priority: 100
+
+
+shot_profiles:
+  top_lane_profile:
+    states:
+      - name: unlit
+      - name: lit
+        show: "lane_lit"
+
+
+shots:
+  left_sling:
+    switch: s_left_slingshot
+  right_sling:
+    switch: s_right_slingshot
+  match_button:
+    switch: s_match_button
+  left_inlane:
+    switch: s_left_inlane
+  right_inlane:
+    switch: s_right_inlane
+  left_outlane:
+    switch: s_left_outlane
+  right_outlane:
+    switch: s_right_outlane
+  center_rollover_top:
+    switch: s_center_rollover_top
+  center_rollover_middle_top:
+    switch: s_center_rollover_middle_top
+  center_rollover_middle_bottom:
+    switch: s_center_rollover_middle_bottom
+  center_rollover_bottom:
+    switch: s_center_rollover_bottom
+  pop_left:
+    switch: s_pop_left
+  pop_right:
+    switch: s_pop_right
+  left_spinner:
+    switch: s_left_spinner
+  center_spinner:
+    switch: s_center_spinner
+  captive_lane_target:
+    switch: s_captive_lane_target
+  left_playfield_switch:
+    switch: s_left_playfield_switch
+  right_playfield_switch:
+    switch: s_right_playfield_switch
+  saucer:
+    switch: s_saucer
+  match_target:
+    switch: s_match_target
+  left_orbit:
+    switch: s_left_orbit
+  eb_target:
+    switch: s_eb_target
+  top_right_target:
+    switch: s_top_right_target
+  top_rollover_left:
+    switch: s_top_rollover_left
+  top_rollover_right:
+    switch: s_top_rollover_right
+  shooter_lane:
+    switch: s_shooter_lane
+  captive_guide_top:
+    switch: s_captive_guide_top
+  captive_guide_bottom:
+    switch: s_captive_guide_bottom
+  orbit_guide_bottom:
+    switch: s_orbit_guide_bottom
+  top_lane_a:
+    switch: s_top_lane_a
+    show_tokens:
+      led: l_lane_a
+      color: white
+    profile: top_lane_profile
+  top_lane_b:
+    switch: s_top_lane_b
+    show_tokens:
+      led: l_lane_b
+      color: white
+    profile: top_lane_profile
+  top_lane_c:
+    switch: s_top_lane_c
+    show_tokens:
+      led: l_lane_c
+      color: white
+    profile: top_lane_profile
+  top_lane_d:
+    switch: s_top_lane_d
+    show_tokens:
+      led: l_lane_d
+      color: white
+    profile: top_lane_profile
+  captiveball_half:
+    switch: s_captive_lane_bottom
+  captiveball_full:
+    switch: s_captive_lane_top
+
+
+
+sequences:
+  special_captiveball_full:
+    events:
+      - captiveball_full_hit
+    events_when_complete: collect_special_captiveball
+    disable_on_complete: True
+    reset_on_complete: False
+    enable_events: light_special, cycle_special_from_left_outlane_to_captive
+    disable_events: cycle_special_from_captive_to_right_outlane
+  special_right_outlane:
+    events:
+      - right_outlane_hit
+    events_when_complete: collect_special_rightoutlane
+    disable_on_complete: True
+    reset_on_complete: False
+    enable_events: cycle_special_from_captive_to_right_outlane
+    disable_events: cycle_special_from_right_outlane_to_left_outlane
+  special_left_outlane:
+    events:
+      - left_outlane_hit
+    events_when_complete: collect_special_leftoutlane
+    disable_on_complete: True
+    reset_on_complete: False
+    enable_events: cycle_special_from_right_outlane_to_left_outlane
+    disable_events: cycle_special_from_left_outlane_to_captive
+  double_bonus:
+    events:
+      - captiveball_half_hit, captiveball_full_hit
+    events_when_complete: light_double_bonus
+    disable_on_complete: True
+    reset_on_complete: False
+    enable_events: light_special
+  bonus_10000:
+    events:
+      - advance_bonus{current_player.bonus_value==0}
+    events_when_complete: bonus_10000
+    disable_on_complete: True
+    reset_on_complete: False
+    start_enabled: True
+    restart_events: mode_base_started, reset_bonus
+    disable_events: ball_will_end
+  bonus_20000:
+    events:
+      - advance_bonus{current_player.bonus_value==1}
+    events_when_complete: bonus_20000
+    disable_on_complete: True
+    reset_on_complete: False
+    start_enabled: False
+    restart_events: bonus_10000
+    disable_events: ball_will_end
+  bonus_30000:
+    events:
+      - advance_bonus{current_player.bonus_value==2}
+    events_when_complete: bonus_30000
+    disable_on_complete: True
+    reset_on_complete: False
+    start_enabled: False
+    restart_events: bonus_20000
+    disable_events: ball_will_end
+  bonus_40000:
+    events:
+      - advance_bonus{current_player.bonus_value==3}
+    events_when_complete: bonus_40000
+    disable_on_complete: True
+    reset_on_complete: False
+    start_enabled: False
+    restart_events: bonus_30000
+    disable_events: ball_will_end
+  bonus_50000:
+    events:
+      - advance_bonus{current_player.bonus_value==4}
+    events_when_complete: bonus_50000
+    disable_on_complete: True
+    reset_on_complete: False
+    start_enabled: False
+    restart_events: bonus_40000
+    disable_events: ball_will_end
+  bonus_60000:
+    events:
+      - advance_bonus{current_player.bonus_value==5}
+    events_when_complete: bonus_60000
+    disable_on_complete: True
+    reset_on_complete: False
+    start_enabled: False
+    restart_events: bonus_50000
+    disable_events: ball_will_end
+  bonus_70000:
+    events:
+      - advance_bonus{current_player.bonus_value==6}
+    events_when_complete: bonus_70000
+    disable_on_complete: True
+    reset_on_complete: False
+    start_enabled: False
+    restart_events: bonus_60000
+    disable_events: ball_will_end
+  bonus_80000:
+    events:
+      - advance_bonus{current_player.bonus_value==7}
+    events_when_complete: bonus_80000
+    disable_on_complete: True
+    reset_on_complete: False
+    start_enabled: False
+    restart_events: bonus_70000
+    disable_events: ball_will_end
+
+
+shot_groups:
+  sg_top_lanes:
+    shots: top_lane_a, top_lane_b, top_lane_c, top_lane_d
+    rotate_left_events: s_left_flipper_active
+    rotate_right_events: s_right_flipper_active
+    reset_events:
+      sg_top_lanes_lit_complete: 1s
+
+
+timers:
+  ball_number_on_displays:
+    end_value: 13
+    tick_interval: 1s
+    start_running: True
+    restart_on_complete: True
+    control_events:
+      - event: ball_will_end
+        action: stop
+      - event: mode_base_started
+        action: jump
+        value: 0
+
+
+event_player:
+  match_target_hit{current_player.number==1 and machine.match_player1_number<=8}: advance_player1_match_number
+  match_target_hit{current_player.number==1 and machine.match_player1_number==9}: reset_player1_match_number
+  match_target_hit{current_player.number==2 and machine.match_player2_number<=8}: advance_player2_match_number
+  match_target_hit{current_player.number==2 and machine.match_player2_number==9}: reset_player2_match_number
+  match_button_hit{machine.playfield_match_number==0 and current_player.ball<3}: match_display_1
+  match_button_hit{machine.playfield_match_number==1 and current_player.ball<3}: match_display_2
+  match_button_hit{machine.playfield_match_number==2 and current_player.ball<3}: match_display_3
+  match_button_hit{machine.playfield_match_number==3 and current_player.ball<3}: match_display_4
+  match_button_hit{machine.playfield_match_number==4 and current_player.ball<3}: match_display_5
+  match_button_hit{machine.playfield_match_number==5 and current_player.ball<3}: match_display_6
+  match_button_hit{machine.playfield_match_number==6 and current_player.ball<3}: match_display_7
+  match_button_hit{machine.playfield_match_number==7 and current_player.ball<3}: match_display_8
+  match_button_hit{machine.playfield_match_number==8 and current_player.ball<3}: match_display_9
+  match_button_hit{machine.playfield_match_number<=8 and current_player.ball<3}: advance_playfield_match_number
+  match_button_hit{machine.playfield_match_number==9 and current_player.ball<3}: reset_playfield_match_number, match_display_0
+  mode_base_started{machine.playfield_match_number==1}: match_display_1
+  mode_base_started{machine.playfield_match_number==2}: match_display_2
+  mode_base_started{machine.playfield_match_number==3}: match_display_3
+  mode_base_started{machine.playfield_match_number==4}: match_display_4
+  mode_base_started{machine.playfield_match_number==5}: match_display_5
+  mode_base_started{machine.playfield_match_number==6}: match_display_6
+  mode_base_started{machine.playfield_match_number==7}: match_display_7
+  mode_base_started{machine.playfield_match_number==8}: match_display_8
+  mode_base_started{machine.playfield_match_number==9}: match_display_9
+  mode_base_started{machine.playfield_match_number==0}: match_display_0
+  saucer_hit: advance_bonus
+  top_lane_a_hit: advance_bonus
+  top_lane_b_hit: advance_bonus
+  top_lane_c_hit: advance_bonus
+  top_lane_d_hit: advance_bonus
+  left_orbit_hit: advance_bonus
+  sg_top_lanes_complete: light_special
+  pop_left_hit{current_player.special_lit==1}: advance_special
+  pop_right_hit{current_player.special_lit==1}: advance_special
+  advance_special{device.sequences.special_captiveball_full.enabled==True}: cycle_special_from_captive_to_right_outlane
+  advance_special{device.sequences.special_right_outlane.enabled==True}: cycle_special_from_right_outlane_to_left_outlane
+  advance_special{device.sequences.special_left_outlane.enabled==True}: cycle_special_from_left_outlane_to_captive
+  collect_special_captiveball: collect_special
+  collect_special_rightoutlane: collect_special
+  collect_special_leftoutlane: collect_special
+  sg_top_lanes_complete{state=="lit" and current_player.special_lit==0}: play_danger_sound
+  sg_top_lanes_complete{state=="lit" and current_player.special_lit==1}: play_nondanger_sound
+  player_score{current_player.number==1 and current_player.score>=10000000 and current_player.tenmillion_achieved==0}: light_player1_million
+  player_score{current_player.number==2 and current_player.score>=10000000 and current_player.tenmillion_achieved==0}: light_player2_million
+  mode_base_started{current_player.number==1 and current_player.score>=10000000 and current_player.tenmillion_achieved==1}: light_player1_million
+  mode_base_started{current_player.number==2 and current_player.score>=10000000 and current_player.tenmillion_achieved==1}: light_player2_million
+
+
+
+variable_player:
+  mode_base_started:
+    a_d_lane_multiplier:
+      action: set
+      int: 1
+    b_c_lane_multiplier:
+      action: set
+      int: 1
+    left_spinner_multiplier:
+      action: set
+      int: 1
+    center_spinner_multiplier:
+      action: set
+      int: 1
+    left_pop_multiplier:
+      action: set
+      int: 1
+    right_pop_multiplier:
+      action: set
+      int: 1
+    bonus_multiplier:
+      action: set
+      int: 1
+    special_lit:
+      action: set
+      int: 0
+    bonus_value:
+      action: set
+      int: 0
+    bonus_10000_earned:
+      action: set
+      int: 0
+    bonus_20000_earned:
+      action: set
+      int: 0
+    bonus_30000_earned:
+      action: set
+      int: 0
+    bonus_40000_earned:
+      action: set
+      int: 0
+    bonus_50000_earned:
+      action: set
+      int: 0
+    bonus_60000_earned:
+      action: set
+      int: 0
+    bonus_70000_earned:
+      action: set
+      int: 0
+    bonus_80000_earned:
+      action: set
+      int: 0
+  left_outlane_hit:
+    score: 10000
+  right_outlane_hit:
+    score: 10000
+  left_inlane_hit:
+    score: 3000
+  right_inlane_hit:
+    score: 3000
+  match_target_hit:
+    score: 1001
+  advance_player1_match_number:
+    match_player1_number:
+      action: add_machine
+      int: 1
+  reset_player1_match_number:
+    match_player1_number:
+      action: set_machine
+      int: 0
+  advance_player2_match_number:
+    match_player2_number:
+      action: add_machine
+      int: 1
+  reset_player2_match_number:
+    match_player2_number:
+      action: set_machine
+      int: 0
+  advance_playfield_match_number:
+    playfield_match_number:
+      action: add_machine
+      int: 1
+  reset_playfield_match_number:
+    playfield_match_number:
+      action: set_machine
+      int: 0
+  saucer_hit:
+    score: 10000
+  top_lane_a_hit:
+    score: 1000 * current_player.a_d_lane_multiplier
+  top_lane_d_hit:
+    score: 1000 * current_player.a_d_lane_multiplier
+  top_lane_b_hit:
+    score: 1000 * current_player.b_c_lane_multiplier
+  top_lane_c_hit:
+    score: 1000 * current_player.b_c_lane_multiplier
+  center_rollover_top_hit:
+    score: 510
+  center_rollover_middle_top_hit:
+    score: 510
+  center_rollover_middle_bottom_hit:
+    score: 510
+  center_rollover_bottom_hit:
+    score: 510
+  left_spinner_hit:
+    score: 100 * current_player.left_spinner_multiplier
+  center_spinner_hit:
+    score: 100 * current_player.center_spinner_multiplier
+  pop_left_hit:
+    score: 100 * current_player.left_pop_multiplier
+  pop_right_hit:
+    score: 100 * current_player.right_pop_multiplier
+  top_rollover_left_hit:
+    score: 500
+    left_spinner_multiplier:
+      action: set
+      int: 30
+    left_pop_multiplier:
+      action: set
+      int: 10
+    a_d_lane_multiplier:
+      action: set
+      int: 10
+  top_rollover_right_hit:
+    score: 500
+    center_spinner_multiplier:
+      action: set
+      int: 30
+    right_pop_multiplier:
+      action: set
+      int: 10
+    b_c_lane_multiplier:
+      action: set
+      int: 10
+  left_orbit_hit:
+    score: 5000
+  eb_target_hit:
+    score: 10000
+  spaceball_eb_collected:
+    score: 40000
+  top_right_target_hit:
+    score: 5000
+  captiveball_half_hit:
+    score: 1000
+  captiveball_full_hit:
+    score: 3000
+  captive_lane_target_hit:
+    score: 10000
+  left_sling_hit:
+    score: 110
+  right_sling_hit:
+    score: 110
+  left_playfield_switch_hit:
+    score: 110
+  right_playfield_switch_hit:
+    score: 110
+  captive_guide_top_hit:
+    score: 110
+  captive_guide_bottom_hit:
+    score: 110
+  orbit_guide_bottom_hit:
+    score: 110
+  light_special:
+    special_lit:
+      int: 1
+      action: set
+  light_double_bonus:
+    bonus_multiplier:
+      int: 2
+      action: set
+  bonus_10000:
+    bonus_value:
+      int: 1
+      action: set
+    bonus_10000_earned:
+      int: 1
+      action: set
+  bonus_20000:
+    bonus_value:
+      int: 2
+      action: set
+    bonus_20000_earned:
+      int: 1
+      action: set
+  bonus_30000:
+    bonus_value:
+      int: 3
+      action: set
+    bonus_30000_earned:
+      int: 1
+      action: set
+  bonus_40000:
+    bonus_value:
+      int: 4
+      action: set
+    bonus_40000_earned:
+      int: 1
+      action: set
+  bonus_50000:
+    bonus_value:
+      int: 5
+      action: set
+    bonus_50000_earned:
+      int: 1
+      action: set
+  bonus_60000:
+    bonus_value:
+      int: 6
+      action: set
+    bonus_60000_earned:
+      int: 1
+      action: set
+  bonus_70000:
+    bonus_value:
+      int: 7
+      action: set
+    bonus_70000_earned:
+      int: 1
+      action: set
+  bonus_80000:
+    bonus_value:
+      int: 8
+      action: set
+    bonus_80000_earned:
+      int: 1
+      action: set
+  collect_special:
+    score: 250000
+  light_player1_million:
+    tenmillion_achieved:
+      action: set
+      int: 1
+  light_player2_million:
+    tenmillion_achieved:
+      action: set
+      int: 1
+  player_added{num==2}:
+    player2_in_game:
+      action: set_machine
+      int: 1
+  extra_ball_spaceball_eb_lit:
+    spaceball_eb_ready:
+      action: set
+      int: 1
+  extra_ball_spaceball_eb_awarded:
+    spaceball_eb_ready:
+      int: 0
+      action: set
+
+
+sound_player:
+  mode_base_started:
+    bgmusic1:
+      action: replace
+      bus: music
+      loops: -1
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  left_spinner_hit:
+    left_spinner:
+      action: play
+      bus: effects
+      max_queue_time: 1s
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  center_spinner_hit:
+    center_spinner:
+      action: play
+      bus: effects
+      max_queue_time: 1s
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  left_outlane_hit{device.sequences.special_left_outlane.enabled==False}:
+    outlane_drain:
+      action: play
+      bus: effects
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  right_outlane_hit{device.sequences.special_right_outlane.enabled==False}:
+    outlane_drain:
+      action: play
+      bus: effects
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  pop_left_hit:
+    pop_sound:
+      action: play
+      bus: effects
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  pop_right_hit:
+    pop_sound:
+      action: play
+      bus: effects
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  left_inlane_hit:
+    inlane_sound:
+      action: play
+      bus: effects
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  right_inlane_hit:
+    inlane_sound:
+      action: play
+      bus: effects
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  left_sling_hit:
+    sling_sound:
+      action: play
+      bus: effects
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  right_sling_hit:
+    sling_sound:
+      action: play
+      bus: effects
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  shooter_lane_hit:
+    whoosh2:
+      action: play
+      bus: effects
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  captive_lane_target_hit:
+    target_random:
+      action: play
+      bus: effects
+      max_queue_time: 250ms
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  match_target_hit:
+    target_random:
+      action: play
+      bus: effects
+      max_queue_time: 250ms
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  eb_target_hit:
+    target_random:
+      action: play
+      bus: effects
+      max_queue_time: 250ms
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  top_right_target_hit:
+    target_random:
+      action: play
+      bus: effects
+      max_queue_time: 250ms
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  left_orbit_hit:
+    left_orbit:
+      action: play
+      bus: effects
+      max_queue_time: 250ms
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  saucer_hit:
+    saucer:
+      action: play
+      bus: effects
+      max_queue_time: 250ms
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  top_lane_a_hit:
+    top_lanes_solo_sound:
+      action: play
+      bus: effects
+      max_queue_time: 250ms
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  top_lane_b_hit:
+    top_lanes_solo_sound:
+      action: play
+      bus: effects
+      max_queue_time: 250ms
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  top_lane_c_hit:
+    top_lanes_solo_sound:
+      action: play
+      bus: effects
+      max_queue_time: 250ms
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  top_lane_d_hit:
+    top_lanes_solo_sound:
+      action: play
+      bus: effects
+      max_queue_time: 250ms
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  top_rollover_left_hit:
+    top_rollovers_beep:
+      action: play
+      bus: effects
+      max_queue_time: 250ms
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  top_rollover_right_hit:
+    top_rollovers_beep:
+      action: play
+      bus: effects
+      max_queue_time: 250ms
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  captiveball_half_hit:
+    captive_lane:
+      action: play
+      bus: effects
+      max_queue_time: 250ms
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  captiveball_full_hit:
+    captive_lane:
+      action: play
+      bus: effects
+      max_queue_time: 250ms
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  center_rollover_bottom_hit:
+    center_rollover_4:
+      action: play
+      bus: effects
+      max_queue_time: 250ms
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  center_rollover_middle_bottom_hit:
+    center_rollover_3:
+      action: play
+      bus: effects
+      max_queue_time: 250ms
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  center_rollover_middle_top_hit:
+    center_rollover_2:
+      action: play
+      bus: effects
+      max_queue_time: 250ms
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  center_rollover_top_hit:
+    center_rollover_1:
+      action: play
+      bus: effects
+      max_queue_time: 250ms
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  play_nondanger_sound:
+    top_lanes_complete:
+      action: play
+      bus: effects
+      max_queue_time: 250ms
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  play_danger_sound:
+    danger_sound:
+      action: replace
+      bus: voice
+      max_queue_time: 1000ms
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  collect_special:
+    special_collect:
+      action: play
+      bus: voice
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  tilt_warning:
+    tilt_warning:
+      action: play
+      bus: voice
+      max_queue_time: 3000ms
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+
+
+extra_balls:
+  spaceball_eb:
+    enabled: True
+    light_events: light_special
+    award_events: eb_target_hit{current_player.spaceball_eb_ready==1}
+    max_per_game: 1
+
+
+show_player:
+  mode_base_started:
+    GI_on:
+      action: play
+      loops: -1
+    center_rollover_gameplay_lights:
+      action: play
+      loops: -1
+    top_rollover_left_show:
+      action: play
+      loops: -1
+    top_rollover_right_show:
+      action: play
+      loops: -1
+    backbox_gameplay_show_1:
+      action: play
+      loops: -1
+      priority: 200
+    backbox_gameplay_show_2:
+      action: play
+      loops: -1
+      priority: 200
+    backbox_gameplay_show_3:
+      action: play
+      loops: -1
+      priority: 200
+  mode_base_started{current_player.number==1}:
+    backbox_2up_show:
+      action: stop
+    backbox_1up_show:
+      action: play
+      loops: -1
+  mode_base_started{current_player.number==2}:
+    backbox_1up_show:
+      action: stop
+    backbox_2up_show:
+      action: play
+      loops: -1
+  ball_will_end:
+    center_rollover_gameplay_lights:
+      action: stop
+    GI_on:
+      action: stop
+    backbox_gameplay_show_1:
+      action: stop
+    backbox_gameplay_show_2:
+      action: stop
+    backbox_gameplay_show_3:
+      action: stop
+  shooter_lane_hit:
+    playfield_shuttle_show:
+      action: play
+      loops: 1
+  spaceball_eb_collected:
+    extra_ball_show:
+      action: play
+      loops: -1
+      priority: 200
+  ball_save_default_timer_start:
+    ball_save_show:
+      action: play
+      loops: -1
+      priority: 2000
+  ball_save_default_hurry_up:
+    ball_save_show:
+      action: stop
+    ball_save_hurryup_show:
+      action: play
+      loops: -1
+      priority: 2000
+  ball_save_default_grace_period:
+    ball_save_hurryup_show:
+      action: stop
+    ball_save_show:
+      action: stop
+  ball_save_default_disabled:
+    ball_save_show:
+      action: stop
+  light_double_bonus:
+    double_bonus_show:
+      action: play
+      loops: -1
+      priority: 2000
+  bonus_10000:
+    bonus_10000_show:
+      action: play
+      loops: -1
+      priority: 2000
+  bonus_20000:
+    bonus_20000_show:
+      action: play
+      loops: -1
+      priority: 2000
+  bonus_30000:
+    bonus_30000_show:
+      action: play
+      loops: -1
+      priority: 2000
+  bonus_40000:
+    bonus_40000_show:
+      action: play
+      loops: -1
+      priority: 2000
+  bonus_50000:
+    bonus_50000_show:
+      action: play
+      loops: -1
+      priority: 2000
+  bonus_60000:
+    bonus_60000_show:
+      action: play
+      loops: -1
+      priority: 2000
+  bonus_70000:
+    bonus_70000_show:
+      action: play
+      loops: -1
+      priority: 2000
+  bonus_80000:
+    bonus_80000_show:
+      action: play
+      loops: -1
+      priority: 2000
+  top_rollover_left_hit:
+    top_rollover_left_show:
+      action: stop
+    top_rollover_left_lights:
+      action: play
+      loops: -1
+      priority: 2000
+  top_rollover_right_hit:
+    top_rollover_right_show:
+      action: stop
+    top_rollover_right_lights:
+      action: play
+      loops: -1
+      priority: 2000
+  left_orbit_hit:
+    playfield_shuttle_show:
+      action: play
+      loops: 0
+      priority: 2000
+  sg_top_lanes_complete:
+    top_lanes_complete_show:
+      action: play
+      loops: 0
+      priority: 5000
+  play_danger_sound:
+    danger_light_show:
+      action: play
+      loops: 0
+      priority: 10000
+  tilt:
+    bonus_10000_show_stop:
+      action: play
+      priority: 10000
+      loops: -1
+    bonus_20000_show_stop:
+      action: play
+      priority: 10000
+      loops: -1
+    bonus_30000_show_stop:
+      action: play
+      priority: 10000
+      loops: -1
+    bonus_40000_show_stop:
+      action: play
+      priority: 10000
+      loops: -1
+    bonus_50000_show_stop:
+      action: play
+      priority: 10000
+      loops: -1
+    bonus_60000_show_stop:
+      action: play
+      priority: 10000
+      loops: -1
+    bonus_70000_show_stop:
+      action: play
+      priority: 10000
+      loops: -1
+    bonus_80000_show_stop:
+      action: play
+      priority: 10000
+      loops: -1
+    tilt_backbox_show:
+      action: play
+      priority: 10000
+      loops: -1
+    backbox_gameplay_show_1:
+      action: stop
+    backbox_gameplay_show_2:
+      action: stop
+    backbox_gameplay_show_3:
+      action: stop
+    center_rollover_gameplay_lights:
+      action: stop
+    GI_on:
+      action: stop
+  light_player1_million:
+    tenmillion_player1:
+      action: play
+      loops: -1
+  light_player2_million:
+    tenmillion_player2:
+      action: play
+      loops: -1
+  mode_base_started{machine.player2_in_game==0}:
+    canplay_1_show:
+      action: play
+      loops: -1
+  mode_base_started{machine.player2_in_game==1}:
+    canplay_1_show:
+      action: play
+      loops: -1
+    canplay_2_show:
+      action: play
+      loops: -1
+
+
+blinkenlight_player:
+  light_special:
+    bl_extra_ball_lit: FFFFFF #white
+    bl_captive_insert_top: FFFFFF #white
+    bl_captive_insert_bottom: FFFFFF #white
+  mode_base_started{current_player.spaceball_eb_ready==1}:
+    bl_extra_ball_lit: FFFFFF #white
+  cycle_special_from_left_outlane_to_captive:
+    bl_leftoutlane_insert: remove
+    bl_captive_insert_top: FFFFFF #white
+  cycle_special_from_captive_to_right_outlane:
+    bl_captive_insert_top: remove
+    bl_rightoutlane_insert: FFFFFF #white
+  cycle_special_from_right_outlane_to_left_outlane:
+    bl_rightoutlane_insert: remove
+    bl_leftoutlane_insert: FFFFFF #white
+  collect_special:
+    bl_leftoutlane_insert: remove
+    bl_captive_insert_top: remove
+    bl_rightoutlane_insert: remove
+  spaceball_eb_collected:
+    bl_extra_ball_lit: remove
+  light_double_bonus:
+    bl_captive_insert_bottom: remove
+  ball_will_end:
+    bl_extra_ball_lit: remove
+    bl_captive_insert_bottom: remove
+    bl_leftoutlane_insert: remove
+    bl_captive_insert_top: remove
+    bl_rightoutlane_insert: remove
+
+
+
+segment_display_player:
+  mode_base_started:
+    player1display:
+      color: 1E90FF #dodgerblue
+      text: "{players[0].score:0>2}"
+      priority: 100
+      flashing: off
+      key: score1
+  mode_base_started{machine.player2_in_game==1}:
+    player2display:
+      color: 1E90FF #dodgerblue
+      text: "{players[1].score:0>2}"
+      priority: 100
+      flashing: off
+      key: score2
+  player_added{num==2}:
+    player2display:
+      color: 1E90FF #dodgerblue
+      text: "{players[1].score:0>2}"
+      priority: 100
+      flashing: off
+      key: score2
+  timer_ball_number_on_displays_complete{current_player.number==1 and current_player.ball==1}:
+    player2display:
+      expire: 3s
+      color: CCCCCC #white
+      text: "  BALL 1 "
+      priority: 1000
+      key: ballinplay
+  timer_ball_number_on_displays_complete{current_player.number==1 and current_player.ball==2}:
+    player2display:
+      expire: 3s
+      color: CCCCCC #white
+      text: "  BALL 2 "
+      priority: 1000
+      key: ballinplay
+  timer_ball_number_on_displays_complete{current_player.number==1 and current_player.ball==3}:
+    player2display:
+      expire: 3s
+      color: CCCCCC #white
+      text: "  BALL 3 "
+      priority: 1000
+      key: ballinplay
+  timer_ball_number_on_displays_complete{current_player.number==2 and current_player.ball==1}:
+    player1display:
+      expire: 3s
+      color: CCCCCC #white
+      text: "  BALL 1 "
+      priority: 1000
+      key: ballinplay
+  timer_ball_number_on_displays_complete{current_player.number==2 and current_player.ball==2}:
+    player1display:
+      expire: 3s
+      color: CCCCCC #white
+      text: "  BALL 2 "
+      priority: 1000
+      key: ballinplay
+  timer_ball_number_on_displays_complete{current_player.number==2 and current_player.ball==3}:
+    player1display:
+      expire: 3s
+      color: CCCCCC #white
+      text: "  BALL 3 "
+      priority: 1000
+      key: ballinplay
+  ball_save_default_saving_ball:
+    player1display:
+      color: FF0000 #red
+      text: "  BALL "
+      expire: 3s
+      priority: 5000
+      key: ballsave
+    player2display:
+      color: FF0000 #red
+      text: " SAVED "
+      expire: 3s
+      priority: 5000
+      key: ballsave
+

@@ -1,0 +1,7 @@
+#show_version=6
+
+- duration: -1
+  lights:
+    l_backbox_gameoverleft: FFFFFF
+    l_backbox_gameovercenter: FFFFFF
+    l_backbox_gameoverright: FFFFFF

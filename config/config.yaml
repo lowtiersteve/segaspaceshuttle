@@ -1,0 +1,460 @@
+#config_version=6
+
+
+hardware:
+  platform: fast
+  driverboards: fast
+  segment_displays: fast
+
+
+fast:
+  net:
+    controller: neuron
+    port: COM9
+    io_loop:
+      cab:
+        model: FP-I/O-0024
+        order: 1
+      "3208":
+        model: FP-I/O-3208
+        order: 2
+      "3208b":
+        model: FP-I/O-3208
+        order: 3
+    debug: False
+    watchdog: 3000
+
+  exp:
+    boards:
+      backbox_lightboard:
+        model: FP-EXP-2000
+      lightboard:
+        model: FP-EXP-0081
+    port: COM8
+    baud: 921600
+    debug: False
+
+  aud:
+    port: COM10
+    baud: 921600
+    debug: True
+
+    main_amp_enabled: True
+    sub_amp_enabled: True
+    headphones_amp_enabled: True
+
+    main_steps: 20
+    sub_steps: 20
+    headphones_steps: 20
+
+    default_main_volume: 40
+    default_sub_volume: 40
+    default_headphones_volume: 10
+
+    persist_volume_settings: True
+
+    max_hw_volume_main: 63
+    max_hw_volume_sub: 63
+    max_hw_volume_headphones: 63
+
+    main_levels_list: None
+    sub_levels_list: None
+    headphones_levels_list: None
+
+    link_sub_to_main: True
+    link_headphones_to_main: False
+
+    headphones_level: headphones
+    mute_speakers_with_headphones: True
+
+  seg:
+    fps: 20
+    port: COM11
+    baud: 230400
+    debug: True
+
+
+playfields:
+  playfield:
+    tags: default
+    default_source_device: bd_trough
+    enable_ball_search: False
+
+
+flippers:
+  left_flipper:
+    main_coil: c_flipper_left_main
+    activation_switch: s_left_flipper
+  right_flipper:
+    main_coil: c_flipper_right_main
+    activation_switch: s_right_flipper
+
+
+segment_displays:
+  player1display:
+    number: 0
+    size: 7
+    default_color: blue
+    update_method: stack
+    integrated_dots: False
+    integrated_commas: False
+    use_dots_for_commas: False
+    default_transition_update_hz: 10
+  player2display:
+    number: 1
+    size: 7
+    default_color: blue
+    update_method: stack
+    integrated_dots: False
+    integrated_commas: False
+    use_dots_for_commas: False
+    default_transition_update_hz: 10
+
+
+config:
+  - coils.yaml
+  - switches.yaml
+  - lights.yaml
+
+
+machine_vars:
+  game_just_played:
+    initial_value: 0
+    persist: False
+    value_type: int
+  master_volume:
+    initial_value: 0.6
+    value_type: float
+    persist: True
+  playfield_match_number:
+    initial_value: 0
+    persist: True
+    value_type: int
+  match_player1_number:
+    initial_value: 0
+    persist: False
+    value_type: int
+  match_player2_number:
+    initial_value: 0
+    persist: False
+    value_type: int
+  player2_in_game:
+    initial_value: 0
+    persist: False
+    value_type: int
+  player2_score:
+    initial_value: 0
+    persist: True
+    value_type: int
+
+
+ball_devices:
+  bd_trough:
+    ball_switches: s_trough
+    eject_coil: c_trough
+    tags: drain, home, trough
+    eject_timeouts: 3s
+  bd_saucer:
+    ball_switches: s_saucer
+    eject_coil: c_saucer
+    eject_timeouts: 1s
+
+
+autofire_coils:
+  pop_right:
+    coil: c_pop_right
+    switch: s_pop_right
+  pop_left:
+    coil: c_pop_left
+    switch: s_pop_left
+
+
+modes:
+  - attract
+  - base
+  - bonus
+  - introshow
+  - matchshow
+#  - tilt
+  - highscore
+
+
+ball_saves:
+  default:
+    active_time: 9s
+    hurry_up_time: 4s
+    grace_period: 1s
+    enable_events: mode_base_started
+    timer_start_events: saucer_hit, shooter_lane_hit
+    auto_launch: False
+    balls_to_save: -1
+
+
+game:
+  balls_per_game: 3
+  max_players: 2
+
+
+event_player:
+  machine_reset_phase_2:
+    game_just_played:
+      action: set_machine
+      int: 0
+  mode_attract_started: enable_always_on_drivers
+  mode_base_started: enable_always_on_drivers
+  s_service_down_active: decrease_main_volume
+  s_service_up_active: increase_main_volume
+
+
+variable_player:
+  game_started:
+    game_just_played:
+      action: set_machine
+      int: 1
+    match_player1_number:
+      action: set_machine
+      int: 0
+    match_player2_number:
+      action: set_machine
+      int: 0
+  increase_main_volume:
+    fast_audio_main_volume:
+      action: add_machine
+      int: 1
+  decrease_main_volume:
+    fast_audio_main_volume:
+      action: add_machine
+      int: -1
+  increase_sub_volume:
+    fast_audio_sub_volume:
+      action: add_machine
+      int: 1
+  decrease_sub_volume:
+    fast_audio_sub_volume:
+      action: add_machine
+      int: -1
+  increase_headphones_volume:
+    fast_audio_headphones_volume:
+      action: add_machine
+      int: 1
+  decrease_headphones_volume:
+    fast_audio_headphones_volume:
+      action: add_machine
+      int: -1
+
+
+player_vars:
+  a_d_lane_multiplier:
+    initial_value: 1
+  b_c_lane_multiplier:
+    initial_value: 1
+  left_spinner_multiplier:
+    initial_value: 1
+  center_spinner_multiplier:
+    initial_value: 1
+  left_pop_multiplier:
+    initial_value: 1
+  right_pop_multiplier:
+    initial_value: 1
+  special_lit:
+    initial_value: 0
+  bonus_multiplier:
+    initial_value: 1
+  bonus_value:
+    initial_value: 0
+  bonus_80000_earned:
+    initial_value: 0
+  bonus_70000_earned:
+    initial_value: 0
+  bonus_60000_earned:
+    initial_value: 0
+  bonus_50000_earned:
+    initial_value: 0
+  bonus_40000_earned:
+    initial_value: 0
+  bonus_30000_earned:
+    initial_value: 0
+  bonus_20000_earned:
+    initial_value: 0
+  bonus_10000_earned:
+    initial_value: 0
+  tenmillion_achieved:
+    initial_value: 0
+  initials:
+    value_type: str
+    initial_value: SLD
+  spaceball_eb_ready:
+    initial_value: 0
+
+
+queue_relay_player:
+  mode_attract_starting{machine.game_just_played==1}:
+    post: start_match_show
+    wait_for: timer_match_show_timer_complete
+
+coil_player:
+  match_display_1:
+    c_match_display_segment_1:
+      action: disable
+    c_match_display_segment_2:
+      action: disable
+    c_match_display_segment_3:
+      action: enable
+    c_match_display_segment_4:
+      action: disable
+    c_match_display_segment_5:
+      action: disable
+    c_match_display_segment_6:
+      action: enable
+    c_match_display_segment_7:
+      action: disable
+  match_display_2:
+    c_match_display_segment_1:
+      action: enable
+    c_match_display_segment_2:
+      action: disable
+    c_match_display_segment_3:
+      action: enable
+    c_match_display_segment_4:
+      action: enable
+    c_match_display_segment_5:
+      action: enable
+    c_match_display_segment_6:
+      action: disable
+    c_match_display_segment_7:
+      action: enable
+  match_display_3:
+    c_match_display_segment_1:
+      action: enable
+    c_match_display_segment_2:
+      action: disable
+    c_match_display_segment_3:
+      action: enable
+    c_match_display_segment_4:
+      action: enable
+    c_match_display_segment_5:
+      action: disable
+    c_match_display_segment_6:
+      action: enable
+    c_match_display_segment_7:
+      action: enable
+  match_display_4:
+    c_match_display_segment_1:
+      action: disable
+    c_match_display_segment_2:
+      action: enable
+    c_match_display_segment_3:
+      action: enable
+    c_match_display_segment_4:
+      action: enable
+    c_match_display_segment_5:
+      action: disable
+    c_match_display_segment_6:
+      action: enable
+    c_match_display_segment_7:
+      action: disable
+  match_display_5:
+    c_match_display_segment_1:
+      action: enable
+    c_match_display_segment_2:
+      action: enable
+    c_match_display_segment_3:
+      action: disable
+    c_match_display_segment_4:
+      action: enable
+    c_match_display_segment_5:
+      action: disable
+    c_match_display_segment_6:
+      action: enable
+    c_match_display_segment_7:
+      action: enable
+  match_display_6:
+    c_match_display_segment_1:
+      action: enable
+    c_match_display_segment_2:
+      action: enable
+    c_match_display_segment_3:
+      action: disable
+    c_match_display_segment_4:
+      action: enable
+    c_match_display_segment_5:
+      action: enable
+    c_match_display_segment_6:
+      action: enable
+    c_match_display_segment_7:
+      action: enable
+  match_display_7:
+    c_match_display_segment_1:
+      action: enable
+    c_match_display_segment_2:
+      action: disable
+    c_match_display_segment_3:
+      action: enable
+    c_match_display_segment_4:
+      action: disable
+    c_match_display_segment_5:
+      action: disable
+    c_match_display_segment_6:
+      action: enable
+    c_match_display_segment_7:
+      action: disable
+  match_display_8:
+    c_match_display_segment_1:
+      action: enable
+    c_match_display_segment_2:
+      action: enable
+    c_match_display_segment_3:
+      action: enable
+    c_match_display_segment_4:
+      action: enable
+    c_match_display_segment_5:
+      action: enable
+    c_match_display_segment_6:
+      action: enable
+    c_match_display_segment_7:
+      action: enable
+  match_display_9:
+    c_match_display_segment_1:
+      action: enable
+    c_match_display_segment_2:
+      action: enable
+    c_match_display_segment_3:
+      action: enable
+    c_match_display_segment_4:
+      action: enable
+    c_match_display_segment_5:
+      action: disable
+    c_match_display_segment_6:
+      action: enable
+    c_match_display_segment_7:
+      action: enable
+  match_display_0:
+    c_match_display_segment_1:
+      action: enable
+    c_match_display_segment_2:
+      action: enable
+    c_match_display_segment_3:
+      action: enable
+    c_match_display_segment_4:
+      action: disable
+    c_match_display_segment_5:
+      action: enable
+    c_match_display_segment_6:
+      action: enable
+    c_match_display_segment_7:
+      action: enable
+  mode_introshow_started:
+    c_match_display_segment_1:
+      action: disable
+    c_match_display_segment_2:
+      action: disable
+    c_match_display_segment_3:
+      action: disable
+    c_match_display_segment_4:
+      action: disable
+    c_match_display_segment_5:
+      action: disable
+    c_match_display_segment_6:
+      action: disable
+    c_match_display_segment_7:
+      action: disable

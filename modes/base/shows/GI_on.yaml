@@ -1,0 +1,34 @@
+#show_version=6
+
+- duration: -1
+  lights:
+    l_upperlane_divider_gi_1: FFFFFF
+    l_upperlane_divider_gi_2: FFFFFF
+    l_upperlane_divider_gi_3: FFFFFF
+    l_upperlane_divider_gi_4: FFFFFF
+    l_captive_plastic_gi_1: FFFFFF
+    l_captive_plastic_gi_2: FFFFFF
+    l_captive_left_gi_1: FFFFFF
+    l_captive_left_gi_2: FFFFFF
+    l_captive_right_gi_1: FFFFFF
+    l_captive_right_gi_2: FFFFFF
+    l_leftpop_gi_1: FFFFFF
+    l_leftpop_gi_2: FFFFFF
+    l_match_leftgi_1: FFFFFF
+    l_match_leftgi_2: FFFFFF
+    l_match_leftgi_3: FFFFFF
+    l_match_leftgi_4: FFFFFF
+    l_match_leftgi_5: FFFFFF
+    l_leftsling_gi_top: FFFFFF
+    l_leftsling_gi_bottom: FFFFFF
+    l_rightsling_gi_top: FFFFFF
+    l_rightsling_gi_bottom: FFFFFF
+    l_belowsaucer_gi: FFFFFF
+    l_topleft_corner_gi_1: FFFFFF
+    l_topleft_corner_gi_2: FFFFFF
+    l_topright_corner_gi_1: FFFFFF
+    l_topright_corner_gi_2: FFFFFF
+    l_orbit_guide_top: FFFFFF
+
+
+

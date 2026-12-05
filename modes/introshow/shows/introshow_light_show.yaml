@@ -1,0 +1,161 @@
+#show_version=6
+
+- duration: 2550ms
+  lights:
+    l_bonus_10000: off
+- duration: 1000ms
+  lights:
+    l_captive_plastic_gi_1: red
+    l_captive_plastic_gi_2: red
+    l_upperlane_divider_gi_4: red
+    l_captive_left_gi_1: red
+    l_captive_left_gi_2: red
+    l_captive_right_gi_1: red
+    l_captive_right_gi_2: red
+- duration: 800ms
+  lights:
+    l_captive_plastic_gi_1: off
+    l_captive_plastic_gi_2: off
+    l_upperlane_divider_gi_4: off
+    l_captive_left_gi_1: off
+    l_captive_left_gi_2: off
+    l_captive_right_gi_1: off
+    l_captive_right_gi_2: off
+    l_match_leftgi_1: yellow
+    l_match_leftgi_2: yellow
+    l_match_leftgi_3: yellow
+    l_match_leftgi_4: yellow
+    l_match_leftgi_5: yellow
+    l_orbit_guide_top: yellow
+    l_leftpop_gi_1: yellow
+    l_leftpop_gi_2: yellow
+- duration: 1500ms
+  lights:
+    l_match_leftgi_1: off
+    l_match_leftgi_2: off
+    l_match_leftgi_3: off
+    l_match_leftgi_4: off
+    l_match_leftgi_5: off
+    l_orbit_guide_top: off
+    l_leftpop_gi_1: off
+    l_leftpop_gi_2: off
+    l_belowsaucer_gi: green
+    l_rightsling_gi_top: green
+    l_rightsling_gi_bottom: green
+    l_leftsling_gi_top: green
+    l_leftsling_gi_bottom: green
+    l_topright_corner_gi_1: green
+    l_topright_corner_gi_2: green
+    l_topleft_corner_gi_1: green
+    l_topleft_corner_gi_2: green
+- duration: 50ms
+  lights:
+    l_belowsaucer_gi: off
+    l_rightsling_gi_top: off
+    l_rightsling_gi_bottom: off
+    l_leftsling_gi_top: off
+    l_leftsling_gi_bottom: off
+    l_topright_corner_gi_1: off
+    l_topright_corner_gi_2: off
+    l_topleft_corner_gi_1: off
+    l_topleft_corner_gi_2: off
+- duration: 100ms
+  lights:
+    l_center_rollover_3: yellow
+    l_center_rollover_4: yellow
+- duration: 100ms
+  lights:
+    l_bonus_10000: yellow
+    l_bonus_50000: yellow
+- duration: 100ms
+  lights:
+    l_bonus_20000: yellow
+    l_bonus_60000: yellow
+- duration: 100ms
+  lights:
+    l_bonus_30000: yellow
+    l_bonus_70000: yellow
+- duration: 100ms
+  lights:
+    l_bonus_40000: yellow
+    l_bonus_80000: yellow
+- duration: 100ms
+  lights:
+    l_rightsling_gi_top: yellow
+    l_rightsling_gi_bottom: yellow
+    l_leftsling_gi_top: yellow
+    l_leftsling_gi_bottom: yellow
+    l_center_rollover_1: yellow
+    l_center_rollover_2: yellow
+- duration: 100ms
+  lights:
+    l_belowsaucer_gi: yellow
+    l_match_leftgi_4: yellow
+    l_match_leftgi_5: yellow
+- duration: 100ms
+  lights:
+    l_match_leftgi_1: yellow
+    l_match_leftgi_2: yellow
+    l_match_leftgi_3: yellow
+    l_captive_right_gi_1: yellow
+    l_captive_right_gi_2: yellow
+    l_captive_left_gi_2: yellow
+- duration: 100ms
+  lights:
+    l_leftpop_gi_1: yellow
+    l_leftpop_gi_2: yellow
+    l_captive_left_gi_1: yellow
+    l_orbit_guide_top: yellow
+- duration: 100ms
+  lights:
+    l_captive_plastic_gi_1: yellow
+    l_captive_plastic_gi_2: yellow
+    l_upperlane_divider_gi_1: yellow
+    l_upperlane_divider_gi_2: yellow
+    l_upperlane_divider_gi_3: yellow
+    l_upperlane_divider_gi_4: yellow
+    l_topright_corner_gi_1: yellow
+    l_topright_corner_gi_2: yellow
+    l_topleft_corner_gi_1: yellow
+    l_topleft_corner_gi_2: yellow
+- duration: 100ms
+  lights:
+    l_center_rollover_1: stop
+    l_center_rollover_2: stop
+    l_center_rollover_3: stop
+    l_center_rollover_4: stop
+    l_bonus_10000: stop
+    l_bonus_20000: stop
+    l_bonus_30000: stop
+    l_bonus_40000: stop
+    l_bonus_50000: stop
+    l_bonus_60000: stop
+    l_bonus_70000: stop
+    l_bonus_80000: stop
+    l_rightsling_gi_top: stop
+    l_rightsling_gi_bottom: stop
+    l_leftsling_gi_top: stop
+    l_leftsling_gi_bottom: stop
+    l_belowsaucer_gi: stop
+    l_match_leftgi_4: stop
+    l_match_leftgi_5: stop
+    l_match_leftgi_1: stop
+    l_match_leftgi_2: stop
+    l_match_leftgi_3: stop
+    l_captive_right_gi_1: stop
+    l_captive_right_gi_2: stop
+    l_captive_left_gi_2: stop
+    l_leftpop_gi_1: stop
+    l_leftpop_gi_2: stop
+    l_captive_left_gi_1: stop
+    l_orbit_guide_top: stop
+    l_captive_plastic_gi_1: stop
+    l_captive_plastic_gi_2: stop
+    l_upperlane_divider_gi_1: stop
+    l_upperlane_divider_gi_2: stop
+    l_upperlane_divider_gi_3: stop
+    l_upperlane_divider_gi_4: stop
+    l_topright_corner_gi_1: stop
+    l_topright_corner_gi_2: stop
+    l_topleft_corner_gi_1: stop
+    l_topleft_corner_gi_2: stop

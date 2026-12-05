@@ -1,0 +1,8 @@
+#show_version=6
+
+- duration: 500ms
+  lights:
+    l_extraball_insert: white
+- duration: 500ms
+  lights:
+    l_extraball_insert: off

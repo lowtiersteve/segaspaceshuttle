@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://dxhi6yyxp5xr0"]
+
+[ext_resource type="Script" uid="uid://dru3usokwlhd3" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_7k4w5"]
+[ext_resource type="Texture2D" uid="uid://cdmki0uvl0vp5" path="res://assets/spaceshuttlebackglass.jpg" id="2_oyi77"]
+
+[node name="SegmentDisplays" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_7k4w5")
+metadata/_custom_type_script = "uid://dru3usokwlhd3"
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(398.99997, 280.99997)
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("2_oyi77")

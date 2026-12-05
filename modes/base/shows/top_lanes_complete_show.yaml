@@ -1,0 +1,50 @@
+#show_version=6
+
+- duration: 100ms
+  lights:
+    l_lane_a: yellow
+    l_lane_b: yellow
+    l_lane_c: yellow
+    l_lane_d: yellow
+- duration: 100ms
+  lights:
+    l_lane_a: off
+    l_lane_b: off
+    l_lane_c: off
+    l_lane_d: off
+- duration: 100ms
+  lights:
+    l_lane_a: yellow
+    l_lane_b: yellow
+    l_lane_c: yellow
+    l_lane_d: yellow
+- duration: 100ms
+  lights:
+    l_lane_a: off
+    l_lane_b: off
+    l_lane_c: off
+    l_lane_d: off
+- duration: 100ms
+  lights:
+    l_lane_a: yellow
+    l_lane_b: yellow
+    l_lane_c: yellow
+    l_lane_d: yellow
+- duration: 100ms
+  lights:
+    l_lane_a: off
+    l_lane_b: off
+    l_lane_c: off
+    l_lane_d: off
+- duration: 100ms
+  lights:
+    l_lane_a: yellow
+    l_lane_b: yellow
+    l_lane_c: yellow
+    l_lane_d: yellow
+- duration: 100ms
+  lights:
+    l_lane_a: off
+    l_lane_b: off
+    l_lane_c: off
+    l_lane_d: off

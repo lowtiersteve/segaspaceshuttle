@@ -1,0 +1,29 @@
+#show_version=6
+
+- duration: 2000ms
+  lights:
+    l_backbox_earthlowerleft: white
+    l_backbox_satellite: red
+- duration: 2000ms
+  lights:
+    l_backbox_deathstarholeleft: white
+- duration: 2000ms
+  lights:
+    l_backbox_spacestationleft: white
+- duration: 2000ms
+  lights:
+    l_backbox_deathstarholeleft: off
+    l_backbox_deathstarholeright: white
+- duration: 2000ms
+  lights:
+    l_backbox_satellite: white
+    l_backbox_spacestationleft: off
+    l_backbox_spacestationright: white
+- duration: 2000ms
+  lights:
+    l_backbox_deathstarholeleft: white
+    l_backbox_deathstarholeright: off
+- duration: 2000ms
+  lights:
+    l_backbox_deathstarholeleft: off
+    l_backbox_spacestationright: off

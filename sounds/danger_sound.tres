@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="MPFSoundAsset" load_steps=4 format=3 uid="uid://dq8567gqw6wqw"]
+
+[ext_resource type="Script" uid="uid://bsvo8cxf10088" path="res://addons/mpf-gmc/classes/mpf_sound_marker.gd" id="1_p4aij"]
+[ext_resource type="Script" uid="uid://e2h352i1jeqi" path="res://addons/mpf-gmc/classes/mpf_sound.gd" id="2_jrx2k"]
+[ext_resource type="AudioStream" uid="uid://bm1lt2y66nly4" path="res://sounds/dangersounds_chungus43a.ogg" id="3_eyrs3"]
+
+[resource]
+script = ExtResource("2_jrx2k")
+stream = ExtResource("3_eyrs3")
+bus = "voice"
+metadata/_custom_type_script = "uid://e2h352i1jeqi"

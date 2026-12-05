@@ -1,0 +1,545 @@
+2026-06-04 09:26:34,933 : INFO : root : Loading config.
+2026-06-04 09:26:34,939 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2026-06-04 09:26:34,941 : WARNING : ConfigProcessor : Config file in cache changed: C:\venv2\mpf\segaspaceshuttle\config\config.yaml
+2026-06-04 09:26:34,941 : INFO : ConfigProcessor : Loading config from file c:\venv2\mpf\Lib\site-packages\mpf\mpfconfig.yaml.
+2026-06-04 09:26:34,959 : INFO : ConfigProcessor : Loading config: c:\venv2\mpf\Lib\site-packages\mpf\mpfconfig.yaml
+2026-06-04 09:26:34,959 : INFO : ConfigProcessor : Loading config from file C:\venv2\mpf\segaspaceshuttle\config\config.yaml.
+2026-06-04 09:26:34,969 : INFO : ConfigProcessor : Loading config: C:\venv2\mpf\segaspaceshuttle\config\config.yaml
+2026-06-04 09:26:34,972 : INFO : ConfigProcessor : Loading config: C:\venv2\mpf\segaspaceshuttle\config\coils.yaml
+2026-06-04 09:26:34,976 : INFO : ConfigProcessor : Loading config: C:\venv2\mpf\segaspaceshuttle\config\switches.yaml
+2026-06-04 09:26:34,983 : INFO : ConfigProcessor : Loading config: C:\venv2\mpf\segaspaceshuttle\config\lights.yaml
+2026-06-04 09:26:34,987 : INFO : ConfigProcessor : Config file cache created: C:\Users\sdona\AppData\Local\Temp\f83a81937565ceef0ea4485306136ba1.mpf_cache
+2026-06-04 09:26:35,132 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\f106d4c732d76c334630537b367b098f.mpf_cache
+2026-06-04 09:26:35,133 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\101ab02411d379c3859e5d9ddf38a8e4.mpf_cache
+2026-06-04 09:26:35,134 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\f106d4c732d76c334630537b367b098f.mpf_cache
+2026-06-04 09:26:35,135 : WARNING : ConfigProcessor : Config file in cache changed: C:\venv2\mpf\segaspaceshuttle\modes\base\config\base.yaml
+2026-06-04 09:26:35,135 : INFO : ConfigProcessor : Loading config from file C:\venv2\mpf\segaspaceshuttle\modes\base\config\base.yaml.
+2026-06-04 09:26:35,155 : INFO : ConfigProcessor : Loading config: C:\venv2\mpf\segaspaceshuttle\modes\base\config\base.yaml
+2026-06-04 09:26:35,157 : INFO : ConfigProcessor : Config file cache created: C:\Users\sdona\AppData\Local\Temp\077f4d1815c1b4420bf536c61663fca1.mpf_cache
+2026-06-04 09:26:35,158 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\01aff774a9d46b2cf7ea9786308b87ef.mpf_cache
+2026-06-04 09:26:35,159 : WARNING : ConfigProcessor : Config file in cache changed: C:\venv2\mpf\segaspaceshuttle\modes\introshow\config\introshow.yaml
+2026-06-04 09:26:35,159 : INFO : ConfigProcessor : Loading config from file C:\venv2\mpf\segaspaceshuttle\modes\introshow\config\introshow.yaml.
+2026-06-04 09:26:35,162 : INFO : ConfigProcessor : Loading config: C:\venv2\mpf\segaspaceshuttle\modes\introshow\config\introshow.yaml
+2026-06-04 09:26:35,163 : INFO : ConfigProcessor : Config file cache created: C:\Users\sdona\AppData\Local\Temp\bd202a69d6066d56ab5369b4e15ddb84.mpf_cache
+2026-06-04 09:26:35,164 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\76eaeffd14903c4d83c26193334094b7.mpf_cache
+2026-06-04 09:26:35,164 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\cb6ecfeeb91b15cf0bc44f28c6d00ca8.mpf_cache
+2026-06-04 09:26:35,165 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\379d470c6758a560a7650fc5dfdfd600.mpf_cache
+2026-06-04 09:26:35,166 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\04c0aff0b1448ada09bfd1bbd4597d52.mpf_cache
+2026-06-04 09:26:35,166 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\a6c9d8c54298bae77c0a8d4e09991457.mpf_cache
+2026-06-04 09:26:35,167 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\648e0a363efe048e53db93150801ffa9.mpf_cache
+2026-06-04 09:26:35,168 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\c7e47f0815a66a4c69f02290ca71f4af.mpf_cache
+2026-06-04 09:26:35,169 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\0baa7ad5e6776edf75cbb06e1d1f98c4.mpf_cache
+2026-06-04 09:26:35,169 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\f6deaef1e1ce3086ed79f64fd2790a94.mpf_cache
+2026-06-04 09:26:35,170 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\b76747cfcfa4e1804aa3522e0107bd38.mpf_cache
+2026-06-04 09:26:35,171 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\0b258d35fc23bb7b7c9c66a54c275192.mpf_cache
+2026-06-04 09:26:35,171 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\13a632dc70035ed097eb39da48399f35.mpf_cache
+2026-06-04 09:26:35,172 : INFO : ConfigProcessor : Loading config from file C:\venv2\mpf\segaspaceshuttle\modes\base\shows\.\backbox_gameplay_show.yaml.
+2026-06-04 09:26:35,173 : INFO : ConfigProcessor : Loading config: C:\venv2\mpf\segaspaceshuttle\modes\base\shows\.\backbox_gameplay_show.yaml
+2026-06-04 09:26:35,173 : INFO : ConfigProcessor : Config file cache created: C:\Users\sdona\AppData\Local\Temp\e7ef5509428a8aa54c984d009c9f7da4.mpf_cache
+2026-06-04 09:26:35,174 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\cdb7652bedca10955aa298313c159de1.mpf_cache
+2026-06-04 09:26:35,174 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\e6c9a6fb9100575812b5b37f4d4508cc.mpf_cache
+2026-06-04 09:26:35,175 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\ffc4ab256374e5389745ef71f543144c.mpf_cache
+2026-06-04 09:26:35,175 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\15308581d07559e029ce614e143f328c.mpf_cache
+2026-06-04 09:26:35,176 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\d4b6a98bf18296d27d391ed5bccee0d2.mpf_cache
+2026-06-04 09:26:35,177 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\7675e3fc872bb0bd33b1aa9ae71782b5.mpf_cache
+2026-06-04 09:26:35,177 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\23409d985bafb0e8ec9f7d303edad1b3.mpf_cache
+2026-06-04 09:26:35,178 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\e0ead9b48c6868a61a3664d5782e2bd4.mpf_cache
+2026-06-04 09:26:35,178 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\f33401336bcbe3f27442a4e2b59010ae.mpf_cache
+2026-06-04 09:26:35,179 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\f055248431c26a87f5bc2314dc302007.mpf_cache
+2026-06-04 09:26:35,179 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\17f5b81477eae84bd4040ca08ef94038.mpf_cache
+2026-06-04 09:26:35,180 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\717f8a4e1416de69b0a7fff7c03166e2.mpf_cache
+2026-06-04 09:26:35,180 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\29f9e1a6b1e6fabf0aae6353fbb6be03.mpf_cache
+2026-06-04 09:26:35,181 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\ac7574ceff82549f63cbf80bcfcde073.mpf_cache
+2026-06-04 09:26:35,181 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\e9b932756fdc710f41f8fee2c9eb69ad.mpf_cache
+2026-06-04 09:26:35,182 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\12404adb0dc05602aa89a4ead6b7ad22.mpf_cache
+2026-06-04 09:26:35,183 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\51ef06377dfe228648ae7103bf7303bc.mpf_cache
+2026-06-04 09:26:35,183 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\8625a065e0827a29309af362aced16c1.mpf_cache
+2026-06-04 09:26:35,184 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\5ee6080c7d3f20b886570228463576c0.mpf_cache
+2026-06-04 09:26:35,184 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\e4bc9af6c3e12f57f002d10ad2b4c54e.mpf_cache
+2026-06-04 09:26:35,185 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\66de90a3d90e14b9b07f772046839249.mpf_cache
+2026-06-04 09:26:35,186 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\e4faa12da855d5f5c7426df26d300a25.mpf_cache
+2026-06-04 09:26:35,186 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\c40608534d38bfa05f4f444f97017a96.mpf_cache
+2026-06-04 09:26:35,187 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\a31ae3b13e615fda3c84421d431b333c.mpf_cache
+2026-06-04 09:26:35,187 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\c0d3f4c650b698b27cc960985c7381ce.mpf_cache
+2026-06-04 09:26:35,188 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\2a96cfe433b15fee41bfe8cc6c767fd0.mpf_cache
+2026-06-04 09:26:35,189 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\eefc7f2a76309836e5e93edbe535a49b.mpf_cache
+2026-06-04 09:26:35,189 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\2fc50a4116d8064fe5d0da103408fc63.mpf_cache
+2026-06-04 09:26:35,190 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\89ddbe1a1413f2b7e980191590b29a49.mpf_cache
+2026-06-04 09:26:35,191 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\afa677cf1e0946f255569e5937080be8.mpf_cache
+2026-06-04 09:26:35,191 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\33be30c745a6fece0481ebc36beaa565.mpf_cache
+2026-06-04 09:26:35,192 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\336f9918fe6ed0ab31aa9a523b57d6d6.mpf_cache
+2026-06-04 09:26:35,192 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\d8669f6547967a0110f4ac097682b5e4.mpf_cache
+2026-06-04 09:26:35,193 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\cc3be880427b72c8d7ac8d94bc16f6f3.mpf_cache
+2026-06-04 09:26:35,194 : INFO : ConfigProcessor : Loading config from cache: C:\Users\sdona\AppData\Local\Temp\2aae8065c14ba52619f4d6dd23ed70e8.mpf_cache
+2026-06-04 09:26:35,194 : INFO : Machine : Mission Pinball Framework Core Engine v0.81.0.dev2
+2026-06-04 09:26:35,195 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': True, 'configfile': ['config.yaml'], 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2026-06-04-09-26-34-mpf-PinballLaptop.log', 'pause': False, 'production': False, 'text_ui': True, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': 'smart_virtual', 'syslog_address': None, 'full_logfile_path': 'C:\\venv2\\mpf\\segaspaceshuttle\\logs\\2026-06-04-09-26-34-mpf-PinballLaptop.log'}
+2026-06-04 09:26:35,195 : INFO : Machine : MPF path: c:\venv2\mpf\Lib\site-packages\mpf
+2026-06-04 09:26:35,195 : INFO : Machine : Machine path: C:\venv2\mpf\segaspaceshuttle
+2026-06-04 09:26:35,195 : INFO : Machine : Platform: win32
+2026-06-04 09:26:35,195 : INFO : Machine : Python executable location: c:\venv2\mpf\Scripts\python.exe
+2026-06-04 09:26:35,195 : INFO : Machine : Python version: 3.11.9 (64-bit)
+2026-06-04 09:26:35,196 : INFO : Machine : Initializing MPF...
+2026-06-04 09:26:35,376 : INFO : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2026-06-04 09:26:35,436 : INFO : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.6, 'prev_value': None, 'change': True}
+2026-06-04 09:26:35,436 : INFO : EventManager : Event: ======'machine_var_player1_score'====== Args={'value': 33500, 'prev_value': None, 'change': True}
+2026-06-04 09:26:35,437 : INFO : EventManager : Event: ======'machine_var_player2_score'====== Args={'value': 55000, 'prev_value': None, 'change': True}
+2026-06-04 09:26:35,437 : INFO : EventManager : Event: ======'machine_var_game_just_played'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:35,437 : INFO : EventManager : Event: ======'machine_var_playfield_match_number'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:35,437 : INFO : EventManager : Event: ======'machine_var_match_player1_number'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:35,437 : INFO : EventManager : Event: ======'machine_var_match_player2_number'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:35,437 : INFO : EventManager : Event: ======'machine_var_player2_in_game'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:35,437 : INFO : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.81.0.dev2', 'prev_value': None, 'change': True}
+2026-06-04 09:26:35,437 : INFO : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.81.0.dev2, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2026-06-04 09:26:35,437 : INFO : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.11.9', 'prev_value': None, 'change': True}
+2026-06-04 09:26:35,449 : INFO : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-10-10.0.26200-SP0', 'prev_value': None, 'change': True}
+2026-06-04 09:26:35,450 : INFO : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2026-06-04 09:26:35,450 : INFO : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '10', 'prev_value': None, 'change': True}
+2026-06-04 09:26:35,450 : INFO : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26200', 'prev_value': None, 'change': True}
+2026-06-04 09:26:35,450 : INFO : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2026-06-04 09:26:35,450 : INFO : EventManager : Event: ======'machine_var_log_file_path'====== Args={'value': 'C:\\venv2\\mpf\\segaspaceshuttle\\logs\\2026-06-04-09-26-34-mpf-PinballLaptop.log', 'prev_value': None, 'change': True}
+2026-06-04 09:26:35,450 : INFO : EventManager : Event: ======'init_phase_1'====== Args={}
+2026-06-04 09:26:35,502 : INFO : EventManager : Event: ======'init_phase_2'====== Args={}
+2026-06-04 09:26:35,502 : INFO : SwitchController : Found active switch: ('3208b-2', <Platform.SmartVirtual>) <switch.s_trough>
+2026-06-04 09:26:35,520 : INFO : EventManager : Event: ======'machine_var_score1_label'====== Args={'value': 'GRAND CHAMPION', 'prev_value': None, 'change': True}
+2026-06-04 09:26:35,520 : INFO : EventManager : Event: ======'machine_var_score1_name'====== Args={'value': 'SLD', 'prev_value': None, 'change': True}
+2026-06-04 09:26:35,520 : INFO : EventManager : Event: ======'machine_var_score1_value'====== Args={'value': 55000, 'prev_value': None, 'change': True}
+2026-06-04 09:26:35,521 : INFO : EventManager : Event: ======'bcp_connection_attempt'====== Args={'name': 'local_display', 'host': 'localhost', 'port': 5050}
+2026-06-04 09:26:35,523 : INFO : BCPClientSocket : Connecting BCP to 'local_display' at localhost:5050...
+2026-06-04 09:26:36,571 : INFO : BCPClientSocket : Connected BCP to 'local_display' localhost:5050
+2026-06-04 09:26:36,572 : INFO : EventManager : Event: ======'bcp_clients_connected'====== Args={}
+2026-06-04 09:26:36,678 : INFO : ball_device.bd_trough : BCH: Initial count: 1
+2026-06-04 09:26:36,679 : INFO : ball_device.bd_trough : State: idle
+2026-06-04 09:26:36,680 : INFO : ball_device.bd_saucer : BCH: Initial count: 0
+2026-06-04 09:26:36,680 : INFO : ball_device.bd_saucer : State: idle
+2026-06-04 09:26:36,694 : INFO : EventManager : Event: ======'init_phase_3'====== Args={}
+2026-06-04 09:26:36,709 : INFO : EventManager : Event: ======'init_phase_4'====== Args={}
+2026-06-04 09:26:36,709 : INFO : BallController : Initial balls found: 1
+2026-06-04 09:26:36,710 : INFO : EventManager : Event: ======'machine_var_audits_events_game_ended'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,710 : INFO : EventManager : Event: ======'machine_var_audits_events_game_started'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,710 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_captive_guide_bottom'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,711 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_captive_guide_top'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,711 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_captive_lane_bottom'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,711 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_captive_lane_target'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,711 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_captive_lane_top'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,711 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_center_rollover_bottom'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,711 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_center_rollover_middle_bottom'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,711 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_center_rollover_middle_top'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,711 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_center_rollover_top'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,711 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_center_spinner'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,711 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_coin_mech'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,711 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_eb_target'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,711 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_flipper'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,711 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_inlane'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,711 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_orbit'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,711 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_outlane'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,711 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_playfield_switch'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,711 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_slingshot'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,711 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_left_spinner'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,711 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_match_button'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,711 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_match_target'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,711 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_orbit_guide_bottom'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,711 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_pop_left'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,713 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_pop_right'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,713 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_flipper'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,713 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_inlane'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,713 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_outlane'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,713 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_playfield_switch'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,713 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_right_slingshot'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,713 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_saucer'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,713 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_service_down'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,713 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_service_enter'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,713 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_service_esc'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,713 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_service_up'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,713 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_slam_tilt'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,713 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_tilt_bob'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,714 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_top_right_target'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,714 : INFO : EventManager : Event: ======'machine_var_audits_missing_switches_s_top_rollover_left'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,714 : INFO : EventManager : Event: ======'machine_var_audits_player_score'====== Args={'value': {'average': 44250, 'top': [55000, 33500], 'total': 2}, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,714 : INFO : EventManager : Event: ======'machine_var_audits_shots_shooter_lane'====== Args={'value': 6, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,714 : INFO : EventManager : Event: ======'machine_var_audits_shots_top_lane_a'====== Args={'value': 3, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,714 : INFO : EventManager : Event: ======'machine_var_audits_shots_top_lane_b'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,714 : INFO : EventManager : Event: ======'machine_var_audits_shots_top_lane_c'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,714 : INFO : EventManager : Event: ======'machine_var_audits_shots_top_lane_d'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,714 : INFO : EventManager : Event: ======'machine_var_audits_shots_top_rollover_right'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,714 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_captive_guide_bottom'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,714 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_captive_guide_top'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,714 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_captive_lane_bottom'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,714 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_captive_lane_target'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,714 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_captive_lane_top'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,714 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_center_rollover_bottom'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,714 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_center_rollover_middle_bottom'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,715 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_center_rollover_middle_top'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,715 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_center_rollover_top'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,715 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_center_spinner'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,715 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_coin_mech'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,715 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_eb_target'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,715 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_flipper'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,715 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_inlane'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,715 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_orbit'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,715 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_outlane'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,715 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_playfield_switch'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,715 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_slingshot'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,715 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_left_spinner'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,715 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_match_button'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,715 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_match_target'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,716 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_orbit_guide_bottom'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,716 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_pop_left'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,716 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_pop_right'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,716 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_flipper'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,716 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_inlane'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,716 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_outlane'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,716 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_playfield_switch'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,716 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_right_slingshot'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,716 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_saucer'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,716 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_service_down'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,716 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_service_enter'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,716 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_service_esc'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,716 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_service_up'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,717 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_shooter_lane'====== Args={'value': 6, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,717 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_slam_tilt'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,717 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_start'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,717 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_tilt_bob'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,717 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_top_lane_a'====== Args={'value': 3, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,717 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_top_lane_b'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,717 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_top_lane_c'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,717 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_top_lane_d'====== Args={'value': 2, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,717 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_top_right_target'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,717 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_top_rollover_left'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,717 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_top_rollover_right'====== Args={'value': 1, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,717 : INFO : EventManager : Event: ======'machine_var_audits_switches_s_trough'====== Args={'value': 6, 'prev_value': None, 'change': True}
+2026-06-04 09:26:36,718 : INFO : EventManager : Event: ======'init_phase_5'====== Args={}
+2026-06-04 09:26:36,762 : INFO : EventManager : Event: ======'init_done'====== Args={}
+2026-06-04 09:26:36,762 : INFO : EventManager : Event: ======'machine_reset_phase_1'====== Args={}
+2026-06-04 09:26:36,771 : INFO : EventManager : Event: ======'machine_reset_phase_2'====== Args={}
+2026-06-04 09:26:36,771 : INFO : EventManager : Event: ======'game_just_played'====== Args={'priority': 0, 'action': 'set_machine', 'int': 0}
+2026-06-04 09:26:36,771 : INFO : EventManager : Event: ======'machine_reset_phase_3'====== Args={}
+2026-06-04 09:26:36,771 : INFO : EventManager : Event: ======'reset_complete'====== Args={}
+2026-06-04 09:26:36,771 : INFO : EventManager : Event: ======'mode_attract_will_start'====== Args={}
+2026-06-04 09:26:36,771 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-04 09:26:36,771 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:26:36,771 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:26:36,771 : INFO : Timer.attract_sound_timer : Starting Timer.
+2026-06-04 09:26:36,771 : INFO : EventManager : Event: ======'timer_attract_sound_timer_started'====== Args={'ticks': 120, 'ticks_remaining': 120}
+2026-06-04 09:26:36,771 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 120, 'ticks_remaining': 120}
+2026-06-04 09:26:36,773 : INFO : EventManager : Event: ======'mode_attract_starting'====== Args={}
+2026-06-04 09:26:36,774 : INFO : Mode.attract : Started. Priority: 10
+2026-06-04 09:26:36,774 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-06-04 09:26:36,774 : INFO : EventManager : Event: ======'mode_attract_started'====== Args={}
+2026-06-04 09:26:36,774 : INFO : EventManager : Event: ======'match_display_0'====== Args={'priority': 0}
+2026-06-04 09:26:36,776 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 120, 'ticks_remaining': 120}
+2026-06-04 09:26:36,776 : INFO : EventManager : Event: ======'enable_always_on_drivers'====== Args={'priority': 0}
+2026-06-04 09:26:36,776 : INFO : coil.c_match_display_segment_1 : Enabling Driver with power 1.0 (pulse_ms 10ms and pulse_power 1.0)
+2026-06-04 09:26:36,776 : INFO : coil.c_match_display_segment_2 : Enabling Driver with power 1.0 (pulse_ms 10ms and pulse_power 1.0)
+2026-06-04 09:26:36,776 : INFO : coil.c_match_display_segment_3 : Enabling Driver with power 1.0 (pulse_ms 10ms and pulse_power 1.0)
+2026-06-04 09:26:36,776 : INFO : coil.c_match_display_segment_4 : Disabling Driver
+2026-06-04 09:26:36,776 : INFO : coil.c_match_display_segment_5 : Enabling Driver with power 1.0 (pulse_ms 10ms and pulse_power 1.0)
+2026-06-04 09:26:36,776 : INFO : coil.c_match_display_segment_6 : Enabling Driver with power 1.0 (pulse_ms 10ms and pulse_power 1.0)
+2026-06-04 09:26:36,776 : INFO : coil.c_match_display_segment_7 : Enabling Driver with power 1.0 (pulse_ms 10ms and pulse_power 1.0)
+2026-06-04 09:26:36,776 : INFO : EventManager : Event: ======'collecting_balls_complete'====== Args={}
+2026-06-04 09:26:36,777 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': None, 'item': 'game_over'}
+2026-06-04 09:26:36,777 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:26:36,792 : INFO : Machine : Starting the main run loop with active modes: [<Mode.attract>]
+2026-06-04 09:26:36,981 : INFO : BcpServer : New client connected.
+2026-06-04 09:26:37,764 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 119, 'ticks_remaining': 119}
+2026-06-04 09:26:37,766 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 1, 'ticks_remaining': 3}
+2026-06-04 09:26:38,794 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 118, 'ticks_remaining': 118}
+2026-06-04 09:26:38,795 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 2, 'ticks_remaining': 2}
+2026-06-04 09:26:39,795 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 3, 'ticks_remaining': 1}
+2026-06-04 09:26:39,796 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 117, 'ticks_remaining': 117}
+2026-06-04 09:26:40,774 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-04 09:26:40,774 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-04 09:26:40,775 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:26:40,775 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:26:40,775 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 116, 'ticks_remaining': 116}
+2026-06-04 09:26:40,776 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'last_scores'}
+2026-06-04 09:26:40,777 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-04 09:26:40,777 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:26:40,778 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:26:41,770 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 115, 'ticks_remaining': 115}
+2026-06-04 09:26:41,770 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 1, 'ticks_remaining': 3}
+2026-06-04 09:26:42,771 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 114, 'ticks_remaining': 114}
+2026-06-04 09:26:42,772 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 2, 'ticks_remaining': 2}
+2026-06-04 09:26:43,768 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 113, 'ticks_remaining': 113}
+2026-06-04 09:26:43,768 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 3, 'ticks_remaining': 1}
+2026-06-04 09:26:44,767 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-04 09:26:44,767 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-04 09:26:44,767 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:26:44,769 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:26:44,769 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 112, 'ticks_remaining': 112}
+2026-06-04 09:26:44,770 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'high_score'}
+2026-06-04 09:26:44,771 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-04 09:26:44,771 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:26:44,771 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:26:45,766 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 1, 'ticks_remaining': 3}
+2026-06-04 09:26:45,766 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 111, 'ticks_remaining': 111}
+2026-06-04 09:26:46,765 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 110, 'ticks_remaining': 110}
+2026-06-04 09:26:46,765 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 2, 'ticks_remaining': 2}
+2026-06-04 09:26:47,768 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 109, 'ticks_remaining': 109}
+2026-06-04 09:26:47,768 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 3, 'ticks_remaining': 1}
+2026-06-04 09:26:48,769 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 108, 'ticks_remaining': 108}
+2026-06-04 09:26:48,770 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-04 09:26:48,770 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-04 09:26:48,770 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:26:48,770 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:26:48,772 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'fast_pinball'}
+2026-06-04 09:26:48,773 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-04 09:26:48,773 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:26:48,773 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:26:49,767 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 1, 'ticks_remaining': 3}
+2026-06-04 09:26:49,767 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 107, 'ticks_remaining': 107}
+2026-06-04 09:26:50,795 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 2, 'ticks_remaining': 2}
+2026-06-04 09:26:50,795 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 106, 'ticks_remaining': 106}
+2026-06-04 09:26:51,765 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 105, 'ticks_remaining': 105}
+2026-06-04 09:26:51,766 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 3, 'ticks_remaining': 1}
+2026-06-04 09:26:52,765 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-04 09:26:52,765 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-04 09:26:52,765 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:26:52,765 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:26:52,765 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 104, 'ticks_remaining': 104}
+2026-06-04 09:26:52,766 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': '1977_sega'}
+2026-06-04 09:26:52,767 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-04 09:26:52,767 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:26:52,768 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:26:53,794 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 103, 'ticks_remaining': 103}
+2026-06-04 09:26:53,795 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 1, 'ticks_remaining': 3}
+2026-06-04 09:26:54,794 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 102, 'ticks_remaining': 102}
+2026-06-04 09:26:54,795 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 2, 'ticks_remaining': 2}
+2026-06-04 09:26:55,790 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 3, 'ticks_remaining': 1}
+2026-06-04 09:26:55,790 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 101, 'ticks_remaining': 101}
+2026-06-04 09:26:56,787 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-04 09:26:56,787 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-04 09:26:56,787 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:26:56,787 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:26:56,787 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 100, 'ticks_remaining': 100}
+2026-06-04 09:26:56,788 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'space_shuttle'}
+2026-06-04 09:26:56,788 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-04 09:26:56,790 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:26:56,790 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:26:57,785 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 99, 'ticks_remaining': 99}
+2026-06-04 09:26:57,785 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 1, 'ticks_remaining': 3}
+2026-06-04 09:26:58,783 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 98, 'ticks_remaining': 98}
+2026-06-04 09:26:58,784 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 2, 'ticks_remaining': 2}
+2026-06-04 09:26:59,780 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 97, 'ticks_remaining': 97}
+2026-06-04 09:26:59,781 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 3, 'ticks_remaining': 1}
+2026-06-04 09:27:00,766 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 96, 'ticks_remaining': 96}
+2026-06-04 09:27:00,797 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-04 09:27:00,797 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-04 09:27:00,797 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:27:00,797 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:27:00,798 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'game_over'}
+2026-06-04 09:27:00,799 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-04 09:27:00,799 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:27:00,799 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:27:01,779 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 95, 'ticks_remaining': 95}
+2026-06-04 09:27:01,780 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 1, 'ticks_remaining': 3}
+2026-06-04 09:27:02,785 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 94, 'ticks_remaining': 94}
+2026-06-04 09:27:02,787 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 2, 'ticks_remaining': 2}
+2026-06-04 09:27:03,783 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 93, 'ticks_remaining': 93}
+2026-06-04 09:27:03,784 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 3, 'ticks_remaining': 1}
+2026-06-04 09:27:04,784 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 92, 'ticks_remaining': 92}
+2026-06-04 09:27:04,784 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-04 09:27:04,784 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-04 09:27:04,784 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:27:04,784 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:27:04,785 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'last_scores'}
+2026-06-04 09:27:04,786 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-04 09:27:04,786 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:27:04,786 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:27:05,781 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 91, 'ticks_remaining': 91}
+2026-06-04 09:27:05,781 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 1, 'ticks_remaining': 3}
+2026-06-04 09:27:06,777 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 90, 'ticks_remaining': 90}
+2026-06-04 09:27:06,808 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 2, 'ticks_remaining': 2}
+2026-06-04 09:27:07,774 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 89, 'ticks_remaining': 89}
+2026-06-04 09:27:07,806 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 3, 'ticks_remaining': 1}
+2026-06-04 09:27:08,777 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 88, 'ticks_remaining': 88}
+2026-06-04 09:27:08,808 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-04 09:27:08,808 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-04 09:27:08,809 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:27:08,809 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:27:08,809 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'high_score'}
+2026-06-04 09:27:08,812 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-04 09:27:08,812 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:27:08,812 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:27:09,793 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 87, 'ticks_remaining': 87}
+2026-06-04 09:27:09,823 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 1, 'ticks_remaining': 3}
+2026-06-04 09:27:10,787 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 86, 'ticks_remaining': 86}
+2026-06-04 09:27:10,817 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 2, 'ticks_remaining': 2}
+2026-06-04 09:27:11,786 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 85, 'ticks_remaining': 85}
+2026-06-04 09:27:11,818 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 3, 'ticks_remaining': 1}
+2026-06-04 09:27:12,786 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 84, 'ticks_remaining': 84}
+2026-06-04 09:27:12,818 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-04 09:27:12,818 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-04 09:27:12,818 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:27:12,818 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:27:12,819 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'fast_pinball'}
+2026-06-04 09:27:12,820 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-04 09:27:12,820 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:27:12,820 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:27:13,790 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 83, 'ticks_remaining': 83}
+2026-06-04 09:27:13,821 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 1, 'ticks_remaining': 3}
+2026-06-04 09:27:14,793 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 82, 'ticks_remaining': 82}
+2026-06-04 09:27:14,825 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 2, 'ticks_remaining': 2}
+2026-06-04 09:27:15,765 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 81, 'ticks_remaining': 81}
+2026-06-04 09:27:15,827 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 3, 'ticks_remaining': 1}
+2026-06-04 09:27:16,764 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 80, 'ticks_remaining': 80}
+2026-06-04 09:27:16,827 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-04 09:27:16,827 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-04 09:27:16,828 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:27:16,828 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:27:16,828 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': '1977_sega'}
+2026-06-04 09:27:16,829 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-04 09:27:16,829 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:27:16,829 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:27:17,792 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 79, 'ticks_remaining': 79}
+2026-06-04 09:27:17,823 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 1, 'ticks_remaining': 3}
+2026-06-04 09:27:18,779 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 78, 'ticks_remaining': 78}
+2026-06-04 09:27:18,811 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 2, 'ticks_remaining': 2}
+2026-06-04 09:27:19,792 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 77, 'ticks_remaining': 77}
+2026-06-04 09:27:19,824 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 3, 'ticks_remaining': 1}
+2026-06-04 09:27:20,792 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 76, 'ticks_remaining': 76}
+2026-06-04 09:27:20,824 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-04 09:27:20,824 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-04 09:27:20,825 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:27:20,825 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:27:20,825 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'space_shuttle'}
+2026-06-04 09:27:20,827 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-04 09:27:20,827 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:27:20,828 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:27:21,779 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 75, 'ticks_remaining': 75}
+2026-06-04 09:27:21,841 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 1, 'ticks_remaining': 3}
+2026-06-04 09:27:22,778 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 74, 'ticks_remaining': 74}
+2026-06-04 09:27:22,840 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 2, 'ticks_remaining': 2}
+2026-06-04 09:27:23,778 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 73, 'ticks_remaining': 73}
+2026-06-04 09:27:23,842 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 3, 'ticks_remaining': 1}
+2026-06-04 09:27:24,777 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 72, 'ticks_remaining': 72}
+2026-06-04 09:27:24,841 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-04 09:27:24,841 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-04 09:27:24,841 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:27:24,841 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:27:24,842 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'game_over'}
+2026-06-04 09:27:24,842 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-04 09:27:24,843 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:27:24,843 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:27:25,772 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 71, 'ticks_remaining': 71}
+2026-06-04 09:27:25,866 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 1, 'ticks_remaining': 3}
+2026-06-04 09:27:26,778 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 70, 'ticks_remaining': 70}
+2026-06-04 09:27:26,865 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 2, 'ticks_remaining': 2}
+2026-06-04 09:27:27,770 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 69, 'ticks_remaining': 69}
+2026-06-04 09:27:27,864 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 3, 'ticks_remaining': 1}
+2026-06-04 09:27:28,770 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 68, 'ticks_remaining': 68}
+2026-06-04 09:27:28,863 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-04 09:27:28,864 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-04 09:27:28,864 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:27:28,864 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:27:28,865 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'last_scores'}
+2026-06-04 09:27:28,867 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-04 09:27:28,867 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:27:28,867 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:27:29,769 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 67, 'ticks_remaining': 67}
+2026-06-04 09:27:29,862 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 1, 'ticks_remaining': 3}
+2026-06-04 09:27:30,769 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 66, 'ticks_remaining': 66}
+2026-06-04 09:27:30,862 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 2, 'ticks_remaining': 2}
+2026-06-04 09:27:31,764 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 65, 'ticks_remaining': 65}
+2026-06-04 09:27:31,888 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 3, 'ticks_remaining': 1}
+2026-06-04 09:27:32,765 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 64, 'ticks_remaining': 64}
+2026-06-04 09:27:32,859 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-04 09:27:32,859 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-04 09:27:32,860 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:27:32,860 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:27:32,861 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'high_score'}
+2026-06-04 09:27:32,863 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-04 09:27:32,863 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:27:32,864 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:27:33,768 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 63, 'ticks_remaining': 63}
+2026-06-04 09:27:33,861 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 1, 'ticks_remaining': 3}
+2026-06-04 09:27:34,766 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 62, 'ticks_remaining': 62}
+2026-06-04 09:27:34,858 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 2, 'ticks_remaining': 2}
+2026-06-04 09:27:35,764 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 61, 'ticks_remaining': 61}
+2026-06-04 09:27:35,889 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 3, 'ticks_remaining': 1}
+2026-06-04 09:27:36,766 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 60, 'ticks_remaining': 60}
+2026-06-04 09:27:36,861 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-04 09:27:36,861 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-04 09:27:36,861 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:27:36,861 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:27:36,862 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'fast_pinball'}
+2026-06-04 09:27:36,863 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-04 09:27:36,863 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:27:36,863 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:27:37,766 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 59, 'ticks_remaining': 59}
+2026-06-04 09:27:37,860 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 1, 'ticks_remaining': 3}
+2026-06-04 09:27:38,765 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 58, 'ticks_remaining': 58}
+2026-06-04 09:27:38,860 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 2, 'ticks_remaining': 2}
+2026-06-04 09:27:39,767 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 57, 'ticks_remaining': 57}
+2026-06-04 09:27:39,861 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 3, 'ticks_remaining': 1}
+2026-06-04 09:27:40,768 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 56, 'ticks_remaining': 56}
+2026-06-04 09:27:40,861 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-04 09:27:40,861 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-04 09:27:40,862 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:27:40,862 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:27:40,862 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': '1977_sega'}
+2026-06-04 09:27:40,864 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-04 09:27:40,864 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:27:40,864 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:27:41,769 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 55, 'ticks_remaining': 55}
+2026-06-04 09:27:41,863 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 1, 'ticks_remaining': 3}
+2026-06-04 09:27:42,769 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 54, 'ticks_remaining': 54}
+2026-06-04 09:27:42,862 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 2, 'ticks_remaining': 2}
+2026-06-04 09:27:43,764 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 53, 'ticks_remaining': 53}
+2026-06-04 09:27:43,858 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 3, 'ticks_remaining': 1}
+2026-06-04 09:27:44,794 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 52, 'ticks_remaining': 52}
+2026-06-04 09:27:44,887 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-04 09:27:44,887 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-04 09:27:44,887 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:27:44,887 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:27:44,888 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'space_shuttle'}
+2026-06-04 09:27:44,888 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-04 09:27:44,888 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:27:44,889 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:27:45,791 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 51, 'ticks_remaining': 51}
+2026-06-04 09:27:45,885 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 1, 'ticks_remaining': 3}
+2026-06-04 09:27:46,778 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 50, 'ticks_remaining': 50}
+2026-06-04 09:27:46,872 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 2, 'ticks_remaining': 2}
+2026-06-04 09:27:47,779 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 49, 'ticks_remaining': 49}
+2026-06-04 09:27:47,872 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 3, 'ticks_remaining': 1}
+2026-06-04 09:27:48,794 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 48, 'ticks_remaining': 48}
+2026-06-04 09:27:48,887 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-04 09:27:48,887 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-04 09:27:48,887 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:27:48,887 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:27:48,888 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'game_over'}
+2026-06-04 09:27:48,888 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-04 09:27:48,889 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:27:48,889 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:27:49,788 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 47, 'ticks_remaining': 47}
+2026-06-04 09:27:49,883 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 1, 'ticks_remaining': 3}
+2026-06-04 09:27:50,788 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 46, 'ticks_remaining': 46}
+2026-06-04 09:27:50,881 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 2, 'ticks_remaining': 2}
+2026-06-04 09:27:51,787 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 45, 'ticks_remaining': 45}
+2026-06-04 09:27:51,882 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 3, 'ticks_remaining': 1}
+2026-06-04 09:27:52,792 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 44, 'ticks_remaining': 44}
+2026-06-04 09:27:52,884 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-04 09:27:52,884 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-04 09:27:52,884 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:27:52,884 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:27:52,886 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'last_scores'}
+2026-06-04 09:27:52,887 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-04 09:27:52,887 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:27:52,887 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:27:53,789 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 43, 'ticks_remaining': 43}
+2026-06-04 09:27:53,882 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 1, 'ticks_remaining': 3}
+2026-06-04 09:27:54,788 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 42, 'ticks_remaining': 42}
+2026-06-04 09:27:54,881 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 2, 'ticks_remaining': 2}
+2026-06-04 09:27:55,784 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 41, 'ticks_remaining': 41}
+2026-06-04 09:27:55,878 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 3, 'ticks_remaining': 1}
+2026-06-04 09:27:56,782 : INFO : EventManager : Event: ======'timer_attract_sound_timer_tick'====== Args={'ticks': 40, 'ticks_remaining': 40}
+2026-06-04 09:27:56,846 : INFO : Machine : Shutting down...
+2026-06-04 09:27:56,846 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2026-06-04 09:27:56,877 : INFO : Timer.attract_carousel_timer : Timer Complete
+2026-06-04 09:27:56,877 : INFO : Timer.attract_carousel_timer : Stopping Timer
+2026-06-04 09:27:56,877 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_stopped'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:27:56,877 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_complete'====== Args={'ticks': 4, 'ticks_remaining': 1}
+2026-06-04 09:27:56,877 : INFO : EventManager : Event: ======'carousel_item_highlighted'====== Args={'carousel': 'attract', 'direction': 'forwards', 'item': 'high_score'}
+2026-06-04 09:27:56,878 : INFO : Timer.attract_carousel_timer : Starting Timer.
+2026-06-04 09:27:56,878 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_started'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:27:56,878 : INFO : EventManager : Event: ======'timer_attract_carousel_timer_tick'====== Args={'ticks': 0, 'ticks_remaining': 4}
+2026-06-04 09:27:56,879 : INFO : root : MPF run loop ended.

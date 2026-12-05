@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="MPFSoundAsset" load_steps=4 format=3 uid="uid://dnvk4632u64c6"]
+
+[ext_resource type="Script" uid="uid://bsvo8cxf10088" path="res://addons/mpf-gmc/classes/mpf_sound_marker.gd" id="1_l5rjl"]
+[ext_resource type="Script" uid="uid://e2h352i1jeqi" path="res://addons/mpf-gmc/classes/mpf_sound.gd" id="2_n656v"]
+[ext_resource type="AudioStream" uid="uid://xkkl2ow81hss" path="res://sounds/toplanescomplete_phia_sky.ogg" id="3_l5rjl"]
+
+[resource]
+script = ExtResource("2_n656v")
+stream = ExtResource("3_l5rjl")
+bus = "effects"
+metadata/_custom_type_script = "uid://e2h352i1jeqi"

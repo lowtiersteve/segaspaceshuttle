@@ -1,0 +1,10 @@
+#show_version=6
+
+- duration: 100ms
+  lights:
+    l_backbox_tiltleft: red
+    l_backbox_tiltright: red
+- duration: 100ms
+  lights:
+    l_backbox_tiltleft: stop
+    l_backbox_tiltright: stop

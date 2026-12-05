@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="MPFSoundAsset" load_steps=4 format=3 uid="uid://tn1eic5fqgkn"]
+
+[ext_resource type="Script" uid="uid://bsvo8cxf10088" path="res://addons/mpf-gmc/classes/mpf_sound_marker.gd" id="1_pc5lx"]
+[ext_resource type="Script" uid="uid://e2h352i1jeqi" path="res://addons/mpf-gmc/classes/mpf_sound.gd" id="2_ycrp6"]
+[ext_resource type="AudioStream" uid="uid://bfyh5rwabk3u3" path="res://sounds/saucer_nicorico.ogg" id="3_pc5lx"]
+
+[resource]
+script = ExtResource("2_ycrp6")
+stream = ExtResource("3_pc5lx")
+bus = "effects"
+metadata/_custom_type_script = "uid://e2h352i1jeqi"

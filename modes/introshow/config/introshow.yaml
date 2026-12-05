@@ -1,0 +1,149 @@
+#config_version=6
+
+mode:
+  start_events: ball_will_start{ball==1 and player==1 and is_extra_ball==False}
+  priority: 200
+
+
+queue_relay_player:
+  ball_starting:
+    post: start_intro_show
+    wait_for: timer_intro_show_timer_complete
+
+
+timers:
+  intro_show_timer:
+    start_value: 6
+    end_value: 0
+    direction: down
+    tick_interval: 1s
+    start_running: True
+  sfx_countdown_timer:
+    start_value: 2
+    end_value: 0
+    direction: down
+    tick_interval: 1s
+    start_running: True
+  sfx_blastoff_timer:
+    start_value: 6
+    end_value: 0
+    direction: down
+    tick_interval: 1s
+    start_running: True
+
+
+sound_player:
+  start_intro_show:
+    intro_music:
+      action: replace
+      bus: music
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  mode_introshow_started:
+    attract_voiceoverspeech:
+      action: stop
+      bus: voice
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  timer_sfx_countdown_timer_complete:
+    countdown_from_3:
+      action: play
+      bus: voice
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  timer_sfx_blastoff_timer_complete:
+    blastoff_engine:
+      action: play
+      bus: effects
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+
+
+show_player:
+  mode_introshow_started:
+    GI_on:
+      action: stop
+    gameover_show:
+      action: stop
+    spaceshuttle_text_show:
+      action: stop
+    tenmillion_player1:
+      action: stop
+    tenmillion_player2:
+      action: stop
+    attract_backglass_shuttle:
+      action: stop
+    attract_space_station:
+      action: stop
+    attract_playfield_bonus:
+      action: stop
+    attract_playfield_lanes:
+      action: stop
+    canplay_1_show:
+      action: play
+      loops: -1
+    introshow_light_show:
+      action: play
+      loops: 0
+  player_added{num==2}:
+    canplay_2_show:
+      action: play
+      loops: -1
+
+
+segment_display_player:
+  mode_introshow_started:
+    player1display:
+      action: add
+      color: FF0000 #red
+      transition:
+        type: push
+        direction: left
+      text: "3 2 1"
+      expire: 6000ms
+      priority: 1000
+      key: intro
+    player2display:
+      action: add
+      color: FF0000 #red
+      transition:
+        type: push
+        direction: left
+      text: "LIFTOFF"
+      expire: 6000ms
+      priority: 1000
+      key: intro
+  player_added{num==2}:
+    player2display:
+      color: 1E90FF #dodgerblue
+      text: "{players[1].score:0>2}"
+      priority: 100
+      flashing: off
+      key: score2
+
+variable_player:
+  mode_introshow_started:
+    player2_in_game:
+      action: set_machine
+      int: 0
+  player_added{num==2}:
+    player2_in_game:
+      action: set_machine
+      int: 1
+

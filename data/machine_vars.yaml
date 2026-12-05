@@ -1,0 +1,16 @@
+master_volume:
+  expire: null
+  expire_secs: null
+  value: 0.6
+player1_score:
+  expire: null
+  expire_secs: null
+  value: 33000
+player2_score:
+  expire: null
+  expire_secs: null
+  value: 47501
+playfield_match_number:
+  expire: null
+  expire_secs: null
+  value: 1

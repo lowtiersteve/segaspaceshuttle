@@ -1,0 +1,147 @@
+#config_version=6
+
+mode_settings:
+  display_delay_ms: 1000
+  bonus_entries:
+    - entry: bonus_80000_collect
+      score: 10000 * current_player.bonus_multiplier
+      player_score_entry: bonus_80000_earned
+      skip_if_negative: True
+    - entry: bonus_70000_collect
+      score: 10000 * current_player.bonus_multiplier
+      player_score_entry: bonus_70000_earned
+      skip_if_negative: True
+    - entry: bonus_60000_collect
+      score: 10000 * current_player.bonus_multiplier
+      player_score_entry: bonus_60000_earned
+      skip_if_negative: True
+    - entry: bonus_50000_collect
+      score: 10000 * current_player.bonus_multiplier
+      player_score_entry: bonus_50000_earned
+      skip_if_negative: True
+    - entry: bonus_40000_collect
+      score: 10000 * current_player.bonus_multiplier
+      player_score_entry: bonus_40000_earned
+      skip_if_negative: True
+    - entry: bonus_30000_collect
+      score: 10000 * current_player.bonus_multiplier
+      player_score_entry: bonus_30000_earned
+      skip_if_negative: True
+    - entry: bonus_20000_collect
+      score: 10000 * current_player.bonus_multiplier
+      player_score_entry: bonus_20000_earned
+      skip_if_negative: True
+    - entry: bonus_10000_collect
+      score: 10000 * current_player.bonus_multiplier
+      player_score_entry: bonus_10000_earned
+      skip_if_negative: True
+
+
+event_player:
+  bonus_entry{entry=="bonus_80000_collect"}: remove_80000
+  bonus_entry{entry=="bonus_70000_collect"}: remove_70000
+  bonus_entry{entry=="bonus_60000_collect"}: remove_60000
+  bonus_entry{entry=="bonus_50000_collect"}: remove_50000
+  bonus_entry{entry=="bonus_40000_collect"}: remove_40000
+  bonus_entry{entry=="bonus_30000_collect"}: remove_30000
+  bonus_entry{entry=="bonus_20000_collect"}: remove_20000
+  bonus_entry{entry=="bonus_10000_collect"}: remove_10000
+
+
+show_player:
+  remove_80000:
+    bonus_80000_show_stop:
+      action: play
+      priority: 10000
+      loops: -1
+  remove_70000:
+    bonus_70000_show_stop:
+      action: play
+      priority: 10000
+      loops: -1
+  remove_60000:
+    bonus_60000_show_stop:
+      action: play
+      priority: 10000
+      loops: -1
+  remove_50000:
+    bonus_50000_show_stop:
+      action: play
+      priority: 10000
+      loops: -1
+  remove_40000:
+    bonus_40000_show_stop:
+      action: play
+      priority: 10000
+      loops: -1
+  remove_30000:
+    bonus_30000_show_stop:
+      action: play
+      priority: 10000
+      loops: -1
+  remove_20000:
+    bonus_20000_show_stop:
+      action: play
+      priority: 10000
+      loops: -1
+  remove_10000:
+    bonus_10000_show_stop:
+      action: play
+      priority: 10000
+      loops: -1
+
+
+sound_player:
+  mode_bonus_started:
+    bgmusic1:
+      action: stop
+      bus: music
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  mode_bonus_started{current_player.bonus_multiplier==1}:
+    bonus_1x_sound:
+      action: play
+      bus: effects
+      max_queue_time: 1s
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  mode_bonus_started{current_player.bonus_multiplier==2}:
+    bonus_2x_sound:
+      action: play
+      bus: effects
+      max_queue_time: 1s
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  mode_bonus_will_stop:
+    bonus_1x_sound:
+      action: stop
+      bus: effects
+      max_queue_time: 1s
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+    bonus_2x_sound:
+      action: stop
+      bus: effects
+      max_queue_time: 1s
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0

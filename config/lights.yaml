@@ -1,0 +1,416 @@
+#config_version=6
+
+lights:
+  l_topright_corner_gi_1:
+    number: lightboard-1-1
+    subtype: led
+    type: grb
+  l_topright_corner_gi_2:
+    number: lightboard-1-2
+    subtype: led
+    type: grb
+
+  l_captive_plastic_gi_1:
+    number: lightboard-2-1
+    subtype: led
+    type: grb
+  l_captive_plastic_gi_2:
+    number: lightboard-2-2
+    subtype: led
+    type: grb
+  l_upperlane_divider_gi_4:
+    number: lightboard-2-3
+    subtype: led
+    type: grb
+  l_upperlane_divider_gi_3:
+    number: lightboard-2-4
+    subtype: led
+    type: grb
+  l_lane_c:
+    number: lightboard-2-5
+    subtype: led
+    type: rgb
+  l_lane_d:
+    number: lightboard-2-6
+    subtype: led
+    type: rgb
+  l_right_pop:
+    number: lightboard-2-7
+    subtype: led
+    type: grb
+
+  l_captive_insert_top:
+    number: lightboard-3-1
+    subtype: led
+    type: rgb
+  l_captive_left_gi_1:
+    number: lightboard-3-2
+    subtype: led
+    type: grb
+  l_captive_insert_bottom:
+    number: lightboard-3-3
+    subtype: led
+    type: rgb
+  l_captive_left_gi_2:
+    number: lightboard-3-4
+    subtype: led
+    type: grb
+  l_captive_right_gi_2:
+    number: lightboard-3-5
+    subtype: led
+    type: grb
+  l_captive_right_gi_1:
+    number: lightboard-3-6
+    subtype: led
+    type: grb
+  l_center_spinner_insert:
+    number: lightboard-3-7
+    subtype: led
+    type: rgb
+
+  l_whenlit_topright:
+    number: lightboard-3-8
+    subtype: led
+    type: rgb
+  l_top_rollover_right:
+    number: lightboard-3-9
+    subtype: led
+    type: rgb
+  l_playfield_planet:
+    number: lightboard-3-10
+    subtype: led
+    type: rgb
+  l_top_rollover_left:
+    number: lightboard-3-11
+    subtype: led
+    type: rgb
+  l_whenlit_topleft:
+    number: lightboard-3-12
+    subtype: led
+    type: rgb
+  l_topleft_corner_gi_2:
+    number: lightboard-3-13
+    subtype: led
+    type: grb
+  l_topleft_corner_gi_1:
+    number: lightboard-3-14
+    subtype: led
+    type: grb
+  l_upperlane_divider_gi_1:
+    number: lightboard-3-15
+    subtype: led
+    type: grb
+  l_upperlane_divider_gi_2:
+    number: lightboard-3-16
+    subtype: led
+    type: grb
+  l_extra_ball_lit:
+    number: lightboard-3-17
+    subtype: led
+    type: rgb
+  l_lane_b:
+    number: lightboard-3-18
+    subtype: led
+    type: rgb
+  l_left_pop:
+    number: lightboard-3-19
+    subtype: led
+    type: grb
+
+  l_lane_a:
+    number: lightboard-4-1
+    subtype: led
+    type: rgb
+  l_playfield_shuttle:
+    number: lightboard-4-2
+    subtype: led
+    type: rgb
+  l_orbit_guide_top:
+    number: lightboard-4-3
+    subtype: led
+    type: grb
+  l_leftpop_gi_1:
+    number: lightboard-4-4
+    subtype: led
+    type: grb
+  l_leftpop_gi_2:
+    number: lightboard-4-5
+    subtype: led
+    type: grb
+  l_center_rollover_1:
+    number: lightboard-4-6
+    subtype: led
+    type: rgb
+  l_center_rollover_2:
+    number: lightboard-4-7
+    subtype: led
+    type: rgb
+  l_center_rollover_3:
+    number: lightboard-4-8
+    subtype: led
+    type: rgb
+  l_center_rollover_4:
+    number: lightboard-4-9
+    subtype: led
+    type: rgb
+  l_bonus_10000:
+    number: lightboard-4-10
+    subtype: led
+    type: rgb
+  l_bonus_20000:
+    number: lightboard-4-11
+    subtype: led
+    type: rgb
+  l_bonus_30000:
+    number: lightboard-4-12
+    subtype: led
+    type: rgb
+  l_bonus_40000:
+    number: lightboard-4-13
+    subtype: led
+    type: rgb
+  l_belowsaucer_gi:
+    number: lightboard-4-14
+    subtype: led
+    type: grb
+  l_rightoutlane_insert:
+    number: lightboard-4-15
+    subtype: led
+    type: rgb
+  l_rightsling_gi_top:
+    number: lightboard-4-16
+    subtype: led
+    type: grb
+  l_rightsling_gi_bottom:
+    number: lightboard-4-17
+    subtype: led
+    type: grb
+  l_doublebonus_insert:
+    number: lightboard-4-18
+    subtype: led
+    type: rgb
+  l_extraball_insert:
+    number: lightboard-4-19
+    subtype: led
+    type: rgb
+  l_leftsling_gi_bottom:
+    number: lightboard-4-20
+    subtype: led
+    type: grb
+  l_leftsling_gi_top:
+    number: lightboard-4-21
+    subtype: led
+    type: grb
+  l_leftoutlane_insert:
+    number: lightboard-4-22
+    subtype: led
+    type: rgb
+  l_match_leftgi_5:
+    number: lightboard-4-23
+    subtype: led
+    type: grb
+  l_match_leftgi_4:
+    number: lightboard-4-24
+    subtype: led
+    type: grb
+  l_match_leftgi_3:
+    number: lightboard-4-25
+    subtype: led
+    type: grb
+  l_match_leftgi_2:
+    number: lightboard-4-26
+    subtype: led
+    type: grb
+  l_match_leftgi_1:
+    number: lightboard-4-27
+    subtype: led
+    type: grb
+  l_left_spinner_insert:
+    number: lightboard-4-28
+    subtype: led
+    type: rgb
+  l_bonus_80000:
+    number: lightboard-4-29
+    subtype: led
+    type: rgb
+  l_bonus_70000:
+    number: lightboard-4-30
+    subtype: led
+    type: rgb
+  l_bonus_60000:
+    number: lightboard-4-31
+    subtype: led
+    type: rgb
+  l_bonus_50000:
+    number: lightboard-4-32
+    subtype: led
+    type: rgb
+
+  l_backbox_earthlowerleft:
+    number: backbox_lightboard-3-10
+    subtype: led
+    type: grb
+  l_backbox_tiltleft:
+    number: backbox_lightboard-3-8
+    subtype: led
+    type: grb
+  l_backbox_tiltright:
+    number: backbox_lightboard-3-9
+    subtype: led
+    type: grb
+  l_backbox_gameoverleft:
+    number: backbox_lightboard-3-7
+    subtype: led
+    type: grb
+  l_backbox_gameovercenter:
+    number: backbox_lightboard-3-6
+    subtype: led
+    type: grb
+  l_backbox_gameoverright:
+    number: backbox_lightboard-3-5
+    subtype: led
+    type: grb
+  l_backbox_1canplay:
+    number: backbox_lightboard-3-3
+    subtype: led
+    type: grb
+  l_backbox_2canplay:
+    number: backbox_lightboard-3-2
+    subtype: led
+    type: grb
+  l_backbox_player1million:
+    number: backbox_lightboard-3-4
+    subtype: led
+    type: grb
+  l_backbox_player2million:
+    number: backbox_lightboard-1-1
+    subtype: led
+    type: grb
+  l_backbox_yournumberleft:
+    number: backbox_lightboard-1-2
+    subtype: led
+    type: grb
+  l_backbox_yournumbercenter:
+    number: backbox_lightboard-1-3
+    subtype: led
+    type: grb
+  l_backbox_yournumberright:
+    number: backbox_lightboard-1-4
+    subtype: led
+    type: grb
+  l_backbox_1up:
+    number: backbox_lightboard-3-1
+    subtype: led
+    type: grb
+  l_backbox_2up:
+    number: backbox_lightboard-1-5
+    subtype: led
+    type: grb
+  l_backbox_deathstarholeleft:
+    number: backbox_lightboard-1-6
+    subtype: led
+    type: grb
+  l_backbox_deathstarholeright:
+    number: backbox_lightboard-1-7
+    subtype: led
+    type: grb
+  l_backbox_shuttlerightwing:
+    number: backbox_lightboard-2-1
+    subtype: led
+    type: grb
+  l_backbox_shuttlecockpit:
+    number: backbox_lightboard-2-2
+    subtype: led
+    type: grb
+  l_backbox_shuttlehull:
+    number: backbox_lightboard-2-3
+    subtype: led
+    type: grb
+  l_backbox_shuttleexhaustright:
+    number: backbox_lightboard-2-4
+    subtype: led
+    type: grb
+  l_backbox_shuttleexhaustcenter:
+    number: backbox_lightboard-2-6
+    subtype: led
+    type: grb
+  l_backbox_shuttleexhaustleft:
+    number: backbox_lightboard-2-5
+    subtype: led
+    type: grb
+  l_backbox_shuttletopwinglower:
+    number: backbox_lightboard-2-7
+    subtype: led
+    type: grb
+  l_backbox_shuttletopwingupper:
+    number: backbox_lightboard-2-8
+    subtype: led
+    type: grb
+  l_backbox_satellite:
+    number: backbox_lightboard-2-9
+    subtype: led
+    type: grb
+  l_backbox_sp:
+    number: backbox_lightboard-2-10
+    subtype: led
+    type: grb
+  l_backbox_ace:
+    number: backbox_lightboard-2-11
+    subtype: led
+    type: grb
+  l_backbox_shu:
+    number: backbox_lightboard-2-12
+    subtype: led
+    type: grb
+  l_backbox_tt:
+    number: backbox_lightboard-2-13
+    subtype: led
+    type: grb
+  l_backbox_le:
+    number: backbox_lightboard-2-14
+    subtype: led
+    type: grb
+  l_backbox_spacestationleft:
+    number: backbox_lightboard-1-9
+    subtype: led
+    type: grb
+  l_backbox_spacestationright:
+    number: backbox_lightboard-1-8
+    subtype: led
+    type: grb
+
+
+  l_start:
+    number: c_start_light_driver
+    platform: drivers
+    type: w
+    tags: lights_2a, lights_2b
+
+  l_launch:
+    number: c_launch_light_driver
+    platform: drivers
+    type: w
+    tags: lights_2a, lights_2b
+
+
+blinkenlights:
+  bl_extra_ball_lit:
+    off_when_multiple: False
+    color_duration: 750ms
+    light: l_extra_ball_lit
+  bl_captive_insert_top:
+    off_when_multiple: False
+    color_duration: 750ms
+    light: l_captive_insert_top
+  bl_captive_insert_bottom:
+    off_when_multiple: False
+    color_duration: 750ms
+    light: l_captive_insert_bottom
+  bl_leftoutlane_insert:
+    off_when_multiple: False
+    color_duration: 750ms
+    light: l_leftoutlane_insert
+  bl_rightoutlane_insert:
+    off_when_multiple: False
+    color_duration: 750ms
+    light: l_rightoutlane_insert

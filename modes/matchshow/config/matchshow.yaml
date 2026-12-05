@@ -1,0 +1,106 @@
+#config_version=6
+
+mode:
+  start_events: mode_attract_will_start{machine.game_just_played==1}
+  stop_events: mode_attract_started
+  priority: 10000
+  game_mode: False
+
+
+timers:
+  match_show_timer:
+    start_value: 6
+    end_value: 0
+    direction: down
+    tick_interval: 1s
+    control_events:
+      - event: mode_matchshow_started
+        action: restart
+    start_running: True
+
+
+event_player:
+  mode_matchshow_started{machine.player2_in_game==0 and machine.match_player1_number==machine.playfield_match_number}: match_yes
+  mode_matchshow_started{machine.player2_score>0 and machine.match_player1_number==machine.playfield_match_number or machine.match_player2_number==machine.playfield_match_number}: match_yes
+  mode_matchshow_started{machine.match_player1_number!=machine.playfield_match_number and machine.match_player2_number!=machine.playfield_match_number}: match_no
+
+
+sound_player:
+  match_yes:
+    match_success:
+      action: play
+      bus: effects
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  match_no:
+    whoosh:
+      action: play
+      bus: effects
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+
+
+show_player:
+  mode_matchshow_started:
+    GI_on:
+      action: stop
+    canplay_1_show:
+      action: stop
+    canplay_2_show:
+      action: stop
+    backbox_1up_show:
+      action: stop
+    backbox_2up_show:
+      action: stop
+    yournumber_show:
+      action: play
+      loops: -1
+
+
+segment_display_player:
+  match_yes:
+    player1display:
+      action: add
+      color: FF0000 #red
+      transition:
+        type: push
+        direction: left
+      text: " MATCH "
+      expire: 6000ms
+      priority: 5000
+    player2display:
+      action: add
+      color: FF0000 #red
+      transition:
+        type: push
+        direction: left
+      text: " MATCH "
+      expire: 6000ms
+      priority: 5000
+  match_no:
+    player1display:
+      action: add
+      color: FF0000 #red
+      transition:
+        type: push
+        direction: left
+      text: "   NO  "
+      expire: 6000ms
+      priority: 5000
+    player2display:
+      action: add
+      color: FF0000 #red
+      transition:
+        type: push
+        direction: left
+      text: " MATCH "
+      expire: 6000ms
+      priority: 5000

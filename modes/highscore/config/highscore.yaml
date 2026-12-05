@@ -1,0 +1,20 @@
+#config_version=6
+
+mode:
+  code: mpf.modes.high_score.code.high_score.HighScore
+  priority: 1500
+  start_events: game_ending, start_high_score
+  game_mode: False
+  use_wait_queue: true
+
+
+high_score:
+  _overwrite: true
+  enter_initials_timeout: 60
+  award_slide_display_time: 4s
+  categories: !!omap
+    - score:
+        - GRAND CHAMPION
+  defaults:
+    score:
+      - SLD: 50000

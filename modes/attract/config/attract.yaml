@@ -1,0 +1,177 @@
+#config_version=6
+
+
+mode_settings:
+  selectable_items:
+    - game_over
+    - last_scores
+    - high_score
+    - fast_pinball
+    - 1977_sega
+    - space_shuttle
+  next_item_events: timer_attract_carousel_timer_complete
+  previous_item_events: s_left_flipper_active
+
+
+timers:
+  attract_carousel_timer:
+    end_value: 4
+    tick_interval: 1s
+    start_running: True
+    control_events:
+      - event: carousel_item_highlighted
+        action: restart
+      - event: flipper_cradle
+        action: stop
+      - event: flipper_cradle_release
+        action: restart
+      - event: game_ended
+        action: start
+  attract_sound_timer:
+    start_value: 120
+    end_value: 0
+    direction: down
+    tick_interval: 1s
+    control_events:
+      - event: game_will_start
+        action: pause
+      - event: mode_attract_started
+        action: restart
+    start_running: True
+
+
+segment_display_player:
+  mode_attract_started:
+    player1display:
+      color: FF0000 #red
+      text: "LOADING"
+    player2display:
+      color: FF0000 #red
+      text: "LOADING"
+  carousel_item_highlighted{item=="game_over"}:
+    player1display:
+      color: FF0000 #red
+      text: "  GAME "
+    player2display:
+      color: FF0000 #red
+      text: " OVER  "
+  carousel_item_highlighted{item=="fast_pinball"}:
+    player1display:
+      color: FF0000 #red
+      text: "  FAST "
+    player2display:
+      color: FF0000 #red
+      text: "PINBALL"
+  carousel_item_highlighted{item=="1977_sega"}:
+    player1display:
+      color: 1E90FF #dodgeblue
+      text: "  1977 "
+    player2display:
+      color: 1E90FF #dodgeblue
+      text: " SEGA  "
+  carousel_item_highlighted{item=="space_shuttle"}:
+    player1display:
+      color: 1E90FF #dodgeblue
+      text: " SPACE "
+    player2display:
+      color: 1E90FF #dodgeblue
+      text: "SHUTTLE"
+  carousel_item_highlighted{item=="last_scores" and machine.player2_in_game==1}:
+    player1display:
+      color: 1E90FF #dodgeblue
+      text: "{machine.player1_score:7d}"
+    player2display:
+      color: 1E90FF #dodgeblue
+      text: "{machine.player2_score:7d}"
+  carousel_item_highlighted{item=="last_scores" and machine.player2_in_game==0}:
+    player1display:
+      color: 1E90FF #dodgeblue
+      text: "{machine.player1_score:7d}"
+    player2display:
+      color: 1E90FF #dodgeblue
+      text: " SCORE "
+  carousel_item_highlighted{item=="high_score"}:
+    player1display:
+      color: FFD700 #gold
+      text: "{machine.score1_value:7d}"
+    player2display:
+      color: FFD700 #gold
+      text: "{machine.score1_value:7d}"
+
+
+show_player:
+  mode_attract_started:
+    canplay_1_show:
+      action: stop
+    canplay_2_show:
+      action: stop
+    yournumber_show:
+      action: stop
+    GI_on:
+      action: play
+      loops: -1
+    gameover_show:
+      action: play
+      loops: -1
+    spaceshuttle_text_show:
+      action: play
+      loops: -1
+    attract_backglass_shuttle:
+      action: play
+      loops: -1
+    attract_space_stations:
+      action: play
+      loops: -1
+    attract_playfield_lanes:
+      action: play
+      loops: -1
+    attract_playfield_bonus:
+      action: play
+      loops: -1
+  light_player1_million:
+    tenmillion_player1:
+      action: play
+      loops: -1
+  light_player2_million:
+    tenmillion_player2:
+      action: play
+      loops: -1
+
+
+sound_player:
+  mode_attract_started{machine.game_just_played==0}:
+    attract_spacestationbeeps:
+      action: play
+      bus: effects
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  mode_attract_started{machine.game_just_played==1}:
+    attract_voiceoverspeech:
+      action: play
+      bus: voice
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+  timer_attract_sound_timer_complete:
+    attract_spacestationbeeps:
+      action: play
+      bus: effects
+      ducking:
+        bus: extra
+        attack: 10ms
+        attenuation: 1.0
+        release_point: 0
+        release: 0
+
+
+event_player:
+  mode_attract_started{machine.player1_score>=10000000}: light_player1_million
+  mode_attract_started{machine.player2_score>=10000000}: light_player2_million
+  mode_attract_started{machine.game_just_played==0}: match_display_0

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="MPFSoundAsset" load_steps=4 format=3 uid="uid://k8myjqqx1bxt"]
+
+[ext_resource type="Script" uid="uid://bsvo8cxf10088" path="res://addons/mpf-gmc/classes/mpf_sound_marker.gd" id="1_x0iam"]
+[ext_resource type="Script" uid="uid://e2h352i1jeqi" path="res://addons/mpf-gmc/classes/mpf_sound.gd" id="2_xfl6x"]
+[ext_resource type="AudioStream" uid="uid://dodq0bk5wbt1u" path="res://sounds/toplanes_cjspellsfish.ogg" id="3_x0iam"]
+
+[resource]
+script = ExtResource("2_xfl6x")
+stream = ExtResource("3_x0iam")
+bus = "effects"
+metadata/_custom_type_script = "uid://e2h352i1jeqi"

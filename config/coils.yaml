@@ -1,0 +1,106 @@
+#config_version=6
+
+coils:
+  c_flipper_left_main:
+    number: 3208-0
+    default_pulse_ms: 50
+    default_hold_power: 0.5
+  c_flipper_right_main:
+    number: 3208-2
+    default_pulse_ms: 40
+    default_hold_power: 0.5
+  c_pop_left:
+    number: 3208-6
+    default_pulse_ms: 20
+  c_pop_right:
+    number: 3208-7
+    default_pulse_ms: 20
+  c_saucer:
+    number: 3208-5
+    default_pulse_ms: 20
+  c_trough:
+    number: 3208-4
+    default_pulse_ms: 22
+
+  c_interlock_control:
+    number: cab-0 # L0
+    allow_enable: true
+    enable_events: enable_always_on_drivers
+    console_log: none
+    file_log: none
+
+  c_coin_mechs:
+    number: cab-1 # L1
+    allow_enable: true
+    enable_events: enable_always_on_drivers
+    console_log: none
+    file_log: none
+
+  c_start_light_driver:
+    number: cab-2 # L2
+    allow_enable: true
+    console_log: none
+    file_log: none
+
+  c_tilt_control:
+    number: cab-3 # L3
+    allow_enable: true
+    enable_events: enable_always_on_drivers
+    console_log: none
+    file_log: none
+
+  c_launch_light_driver:
+    number: cab-4 # L4
+    allow_enable: true
+    console_log: none
+    file_log:
+
+
+  c_match_display_segment_1:
+    number: 3208b-2
+    default_hold_power: 1
+    allow_enable: True
+    pulse_with_timed_enable: True
+    default_timed_enable_ms: -1
+  c_match_display_segment_2:
+    number: 3208b-3
+    default_hold_power: 1
+    allow_enable: True
+    pulse_with_timed_enable: True
+    default_timed_enable_ms: -1
+  c_match_display_segment_3:
+    number: 3208b-0
+    default_hold_power: 1
+    allow_enable: True
+    pulse_with_timed_enable: True
+    default_timed_enable_ms: -1
+  c_match_display_segment_4:
+    number: 3208b-1
+    default_hold_power: 1
+    allow_enable: True
+    pulse_with_timed_enable: True
+    default_timed_enable_ms: -1
+  c_match_display_segment_5:
+    number: 3208b-4
+    default_hold_power: 1
+    allow_enable: True
+    pulse_with_timed_enable: True
+    default_timed_enable_ms: -1
+  c_match_display_segment_6:
+    number: 3208b-6
+    default_hold_power: 1
+    allow_enable: True
+    pulse_with_timed_enable: True
+    default_timed_enable_ms: -1
+  c_match_display_segment_7:
+    number: 3208b-5
+    default_hold_power: 1
+    allow_enable: True
+    pulse_with_timed_enable: True
+    default_timed_enable_ms: -1
+  c_match_display_segment_dot:
+    number: 3208b-7
+    default_hold_power: 1
+    allow_enable: True
+    pulse_with_timed_enable: True
+    default_timed_enable_ms: -1

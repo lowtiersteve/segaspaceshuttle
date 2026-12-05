@@ -1,0 +1,70 @@
+#show_version=6
+
+- duration: 350ms
+  lights:
+    l_bonus_10000: white
+- duration: 350ms
+  lights:
+    l_bonus_20000: white
+- duration: 350ms
+  lights:
+    l_bonus_30000: white
+- duration: 350ms
+  lights:
+    l_bonus_40000: white
+- duration: 350ms
+  lights:
+    l_bonus_50000: white
+- duration: 350ms
+  lights:
+    l_bonus_60000: white
+- duration: 350ms
+  lights:
+    l_bonus_70000: white
+- duration: 350ms
+  lights:
+    l_bonus_80000: white
+- duration: 350ms
+  lights:
+    l_bonus_10000: off
+    l_bonus_20000: off
+    l_bonus_30000: off
+    l_bonus_40000: off
+    l_bonus_50000: off
+    l_bonus_60000: off
+    l_bonus_70000: off
+    l_bonus_80000: off
+- duration: 250ms
+  lights:
+    l_bonus_10000: white
+- duration: 250ms
+  lights:
+    l_bonus_10000: off
+    l_bonus_20000: white
+- duration: 250ms
+  lights:
+    l_bonus_20000: off
+    l_bonus_30000: white
+- duration: 250ms
+  lights:
+    l_bonus_30000: off
+    l_bonus_40000: white
+- duration: 250ms
+  lights:
+    l_bonus_40000: off
+    l_bonus_50000: white
+- duration: 250ms
+  lights:
+    l_bonus_50000: off
+    l_bonus_60000: white
+- duration: 250ms
+  lights:
+    l_bonus_60000: off
+    l_bonus_70000: white
+- duration: 250ms
+  lights:
+    l_bonus_70000: off
+    l_bonus_80000: white
+- duration: 250ms
+  lights:
+    l_bonus_80000: off

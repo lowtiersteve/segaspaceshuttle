@@ -1,0 +1,154 @@
+#config_version=6
+
+virtual_platform_start_active_switches: s_trough
+
+switches:
+  s_left_flipper:
+    number: cab-8
+    tags: left_flipper
+  s_right_flipper:
+    number: cab-16
+    tags: right_flipper
+  s_start:
+    number: cab-10
+    tags: start
+    ignore_window_ms: 100
+  s_trough:
+    number: 3208b-2
+    tags: trough
+  s_match_button:
+    number: cab-5
+    tags: match_button
+  s_left_inlane:
+    number: 3208b-4
+    tags: left_inlane
+  s_right_inlane:
+    number: 3208-4
+    tags: right_inlane
+  s_left_outlane:
+    number: 3208b-3
+    tags: left_outlane
+  s_right_outlane:
+    number: 3208-5
+    tags: right_outlane
+  s_center_rollover_top:
+    number: 3208-24
+    tags: center_rollover_top
+  s_center_rollover_middle_top:
+    number: 3208-1
+    tags: center_rollover_middle_top
+  s_center_rollover_middle_bottom:
+    number: 3208-0
+    tags: center_rollover_middle_bottom
+  s_center_rollover_bottom:
+    number: 3208-2
+    tags: center_rollover_bottom
+  s_top_lane_a:
+    number: 3208-26
+    tags: top_lane_a
+  s_top_lane_b:
+    number: 3208-22
+    tags: top_lane_b
+  s_top_lane_c:
+    number: 3208-20
+    tags: top_lane_c
+  s_top_lane_d:
+    number: 3208-18
+    tags: top_lane_d
+  s_pop_left:
+    number: 3208-31
+    tags: pop_left
+  s_pop_right:
+    number: 3208-16
+    tags: pop_right
+  s_left_slingshot:
+    number: 3208b-5
+    tags: left_slingshot
+  s_right_slingshot:
+    number: 3208-3
+    tags: right_slingshot
+  s_left_spinner:
+    number: 3208-28
+    type: NC
+    tags: left_spinner
+  s_center_spinner:
+    number: 3208-30
+    type: NC
+    tags: center_spinner
+  s_captive_lane_bottom:
+    number: 3208-9
+    tags: captive_lane_bottom
+  s_captive_lane_top:
+    number: 3208-11
+    tags: captive_lane_top
+  s_captive_lane_target:
+    number: 3208-13
+    tags: captive_lane_target
+  s_left_playfield_switch:
+    number: 3208b-6
+    tags: left_playfield_switch
+  s_right_playfield_switch:
+    number: 3208-6
+    tags: right_playfield_switch
+  s_saucer:
+    number: 3208-8
+    tags: saucer
+  s_match_target:
+    number: 3208b-7
+    tags: match_target
+  s_left_orbit:
+    number: 3208-27
+    tags: left_orbit
+  s_eb_target:
+    number: 3208-19
+    tags: eb_target
+  s_top_right_target:
+    number: 3208-14
+    tags: top_right_target
+  s_top_rollover_left:
+    number: 3208-25
+    tags: top_rollover_left
+  s_top_rollover_right:
+    number: 3208-21
+    tags: top_rollover_right
+  s_shooter_lane:
+    number: 3208-10
+    tags: shooter_lane
+  s_captive_guide_top:
+    number: 3208-12
+    tags: captive_guide_top
+  s_captive_guide_bottom:
+    number: 3208-15
+    tags: captive_guide_bottom
+  s_orbit_guide_bottom:
+    number: 3208-29
+    tags: orbit_guide_bottom
+  s_tilt_bob:
+    number: cab-11
+    tags: tilt_warning
+    ignore_window_ms: 200
+  s_coin_mech:
+    number: cab-6
+    tags: coin, credit
+    ignore_window_ms: 200
+  s_slam_tilt:
+    number: cab-7
+    tags: slam_tilt
+    ignore_window_ms: 200
+  s_service_enter:
+    number: cab-0
+    tags: service_enter
+    ignore_window_ms: 200
+  s_service_esc:
+    number: cab-3
+    tags: service_esc
+    ignore_window_ms: 200
+  s_service_down:
+    number: cab-2
+    tags: service_down
+    ignore_window_ms: 200
+  s_service_up:
+    number: cab-1
+    tags: service_up
+    ignore_window_ms: 200
+

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="MPFSoundAsset" load_steps=4 format=3 uid="uid://cd5jsqpwcirw2"]
+
+[ext_resource type="Script" uid="uid://bsvo8cxf10088" path="res://addons/mpf-gmc/classes/mpf_sound_marker.gd" id="1_qhkud"]
+[ext_resource type="Script" uid="uid://e2h352i1jeqi" path="res://addons/mpf-gmc/classes/mpf_sound.gd" id="2_rs0jk"]
+[ext_resource type="AudioStream" uid="uid://c2juu5hu0jsoq" path="res://sounds/centerrollover3_belanhud.ogg" id="3_qhkud"]
+
+[resource]
+script = ExtResource("2_rs0jk")
+stream = ExtResource("3_qhkud")
+bus = "effects"
+metadata/_custom_type_script = "uid://e2h352i1jeqi"

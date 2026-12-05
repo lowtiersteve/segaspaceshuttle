@@ -1,0 +1,70 @@
+#show_version=6
+
+- duration: 350ms
+  lights:
+    l_backbox_sp: white
+- duration: 350ms
+  lights:
+    l_backbox_ace: white
+- duration: 350ms
+  lights:
+    l_backbox_shu: white
+- duration: 350ms
+  lights:
+    l_backbox_tt: white
+- duration: 3000ms
+  lights:
+    l_backbox_le: white
+- duration: 200ms
+  lights:
+    l_backbox_sp: stop
+    l_backbox_ace: stop
+    l_backbox_shu: stop
+    l_backbox_tt: stop
+    l_backbox_le: stop
+- duration: 1500ms
+  lights:
+    l_backbox_sp: white
+    l_backbox_ace: white
+- duration: 1500ms
+  lights:
+    l_backbox_sp: stop
+    l_backbox_ace: stop
+    l_backbox_shu: white
+    l_backbox_tt: white
+    l_backbox_le: white
+- duration: 1500ms
+  lights:
+    l_backbox_sp: white
+    l_backbox_ace: white
+    l_backbox_shu: stop
+    l_backbox_tt: stop
+    l_backbox_le: stop
+- duration: 1500ms
+  lights:
+    l_backbox_sp: stop
+    l_backbox_ace: stop
+    l_backbox_shu: white
+    l_backbox_tt: white
+    l_backbox_le: white
+- duration: 200ms
+  lights:
+    l_backbox_sp: stop
+    l_backbox_ace: stop
+    l_backbox_shu: stop
+    l_backbox_tt: stop
+    l_backbox_le: stop
+- duration: 5000ms
+  lights:
+    l_backbox_sp: white
+    l_backbox_ace: white
+    l_backbox_shu: white
+    l_backbox_tt: white
+    l_backbox_le: white
+- duration: 250ms
+  lights:
+    l_backbox_sp: stop
+    l_backbox_ace: stop
+    l_backbox_shu: stop
+    l_backbox_tt: stop
+    l_backbox_le: stop

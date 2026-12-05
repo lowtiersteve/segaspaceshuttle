@@ -1,0 +1,159 @@
+#show_version=6
+
+- duration: 3000ms
+  lights:
+    l_backbox_shuttlerightwing: white
+    l_backbox_shuttlecockpit: white
+    l_backbox_shuttlehull: white
+    l_backbox_shuttletopwinglower: white
+    l_backbox_shuttletopwingupper: white
+- duration: 200ms
+  lights:
+    l_backbox_shuttleexhaustright: yellow
+    l_backbox_shuttleexhaustcenter: yellow
+    l_backbox_shuttleexhaustleft: yellow
+- duration: 200ms
+  lights:
+    l_backbox_shuttleexhaustright: off
+    l_backbox_shuttleexhaustcenter: off
+    l_backbox_shuttleexhaustleft: off
+- duration: 200ms
+  lights:
+    l_backbox_shuttleexhaustright: yellow
+    l_backbox_shuttleexhaustcenter: yellow
+    l_backbox_shuttleexhaustleft: yellow
+- duration: 200ms
+  lights:
+    l_backbox_shuttleexhaustright: off
+    l_backbox_shuttleexhaustcenter: off
+    l_backbox_shuttleexhaustleft: off
+- duration: 200ms
+  lights:
+    l_backbox_shuttleexhaustright: yellow
+    l_backbox_shuttleexhaustcenter: yellow
+    l_backbox_shuttleexhaustleft: yellow
+- duration: 200ms
+  lights:
+    l_backbox_shuttleexhaustright: off
+    l_backbox_shuttleexhaustcenter: off
+    l_backbox_shuttleexhaustleft: off
+- duration: 200ms
+  lights:
+    l_backbox_shuttleexhaustright: yellow
+    l_backbox_shuttleexhaustcenter: yellow
+    l_backbox_shuttleexhaustleft: yellow
+- duration: 200ms
+  lights:
+    l_backbox_shuttleexhaustright: off
+    l_backbox_shuttleexhaustcenter: off
+    l_backbox_shuttleexhaustleft: off
+- duration: 200ms
+  lights:
+    l_backbox_shuttleexhaustright: yellow
+    l_backbox_shuttleexhaustcenter: yellow
+    l_backbox_shuttleexhaustleft: yellow
+- duration: 200ms
+  lights:
+    l_backbox_shuttleexhaustright: off
+    l_backbox_shuttleexhaustcenter: off
+    l_backbox_shuttleexhaustleft: off
+- duration: 200ms
+  lights:
+    l_backbox_shuttleexhaustright: yellow
+    l_backbox_shuttleexhaustcenter: yellow
+    l_backbox_shuttleexhaustleft: yellow
+- duration: 200ms
+  lights:
+    l_backbox_shuttleexhaustright: off
+    l_backbox_shuttleexhaustcenter: off
+    l_backbox_shuttleexhaustleft: off
+- duration: 200ms
+  lights:
+    l_backbox_shuttleexhaustright: yellow
+    l_backbox_shuttleexhaustcenter: yellow
+    l_backbox_shuttleexhaustleft: yellow
+- duration: 200ms
+  lights:
+    l_backbox_shuttleexhaustright: off
+    l_backbox_shuttleexhaustcenter: off
+    l_backbox_shuttleexhaustleft: off
+- duration: 200ms
+  lights:
+    l_backbox_shuttleexhaustright: yellow
+    l_backbox_shuttleexhaustcenter: yellow
+    l_backbox_shuttleexhaustleft: yellow
+- duration: 200ms
+  lights:
+    l_backbox_shuttleexhaustright: off
+    l_backbox_shuttleexhaustcenter: off
+    l_backbox_shuttleexhaustleft: off
+- duration: 200ms
+  lights:
+    l_backbox_shuttleexhaustright: yellow
+    l_backbox_shuttleexhaustcenter: yellow
+    l_backbox_shuttleexhaustleft: yellow
+- duration: 200ms
+  lights:
+    l_backbox_shuttleexhaustright: off
+    l_backbox_shuttleexhaustcenter: off
+    l_backbox_shuttleexhaustleft: off
+- duration: 200ms
+  lights:
+    l_backbox_shuttleexhaustright: yellow
+    l_backbox_shuttleexhaustcenter: yellow
+    l_backbox_shuttleexhaustleft: yellow
+- duration: 200ms
+  lights:
+    l_backbox_shuttleexhaustright: off
+    l_backbox_shuttleexhaustcenter: off
+    l_backbox_shuttleexhaustleft: off
+- duration: 200ms
+  lights:
+    l_backbox_shuttleexhaustright: yellow
+    l_backbox_shuttleexhaustcenter: yellow
+    l_backbox_shuttleexhaustleft: yellow
+- duration: 200ms
+  lights:
+    l_backbox_shuttleexhaustright: off
+    l_backbox_shuttleexhaustcenter: off
+    l_backbox_shuttleexhaustleft: off
+- duration: 200ms
+  lights:
+    l_backbox_shuttleexhaustright: yellow
+    l_backbox_shuttleexhaustcenter: yellow
+    l_backbox_shuttleexhaustleft: yellow
+- duration: 200ms
+  lights:
+    l_backbox_shuttleexhaustright: off
+    l_backbox_shuttleexhaustcenter: off
+    l_backbox_shuttleexhaustleft: off
+- duration: 200ms
+  lights:
+    l_backbox_shuttleexhaustright: yellow
+    l_backbox_shuttleexhaustcenter: yellow
+    l_backbox_shuttleexhaustleft: yellow
+- duration: 200ms
+  lights:
+    l_backbox_shuttleexhaustright: off
+    l_backbox_shuttleexhaustcenter: off
+    l_backbox_shuttleexhaustleft: off
+- duration: 200ms
+  lights:
+    l_backbox_shuttleexhaustright: yellow
+    l_backbox_shuttleexhaustcenter: yellow
+    l_backbox_shuttleexhaustleft: yellow
+- duration: 200ms
+  lights:
+    l_backbox_shuttleexhaustright: off
+    l_backbox_shuttleexhaustcenter: off
+    l_backbox_shuttleexhaustleft: off
+- duration: 200ms
+  lights:
+    l_backbox_shuttleexhaustright: yellow
+    l_backbox_shuttleexhaustcenter: yellow
+    l_backbox_shuttleexhaustleft: yellow
+- duration: 200ms
+  lights:
+    l_backbox_shuttleexhaustright: off
+    l_backbox_shuttleexhaustcenter: off
+    l_backbox_shuttleexhaustleft: off

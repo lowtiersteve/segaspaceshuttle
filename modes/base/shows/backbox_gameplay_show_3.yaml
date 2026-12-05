@@ -1,0 +1,9 @@
+#show_version=6
+
+- duration: -1
+  lights:
+    l_backbox_sp: white
+    l_backbox_ace: white
+    l_backbox_shu: white
+    l_backbox_tt: white
+    l_backbox_le: white

@@ -1,0 +1,16 @@
+[gd_resource type="AudioStreamRandomizer" load_steps=6 format=3 uid="uid://delfkeserutmo"]
+
+[ext_resource type="AudioStream" uid="uid://tnoo8hrq36sl" path="res://sounds/target1.ogg" id="1_rj4kv"]
+[ext_resource type="AudioStream" uid="uid://ciur5qfk6p1o2" path="res://sounds/target2.ogg" id="2_0h2ng"]
+[ext_resource type="AudioStream" uid="uid://748qe5t18n7p" path="res://sounds/target3.ogg" id="3_nsdex"]
+[ext_resource type="AudioStream" uid="uid://ccjv3iljh4kpv" path="res://sounds/target5.ogg" id="4_1ai4p"]
+[ext_resource type="AudioStream" uid="uid://b7o7e7qfchnxw" path="res://sounds/target6.ogg" id="5_guq1o"]
+
+[resource]
+playback_mode = 1
+streams_count = 5
+stream_0/stream = ExtResource("1_rj4kv")
+stream_1/stream = ExtResource("2_0h2ng")
+stream_2/stream = ExtResource("3_nsdex")
+stream_3/stream = ExtResource("4_1ai4p")
+stream_4/stream = ExtResource("5_guq1o")
